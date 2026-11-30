@@ -1173,7 +1173,7 @@ window.RDCA_DATA = {
       },
       "code": "LYD",
       "established": "1864",
-      "ground": "Lilydale Reserve",
+      "ground": "Lilydale Recreation Reserve",
       "suburb": "Lilydale",
       "email": "lyd@rdca.com",
       "dbId": "18",
