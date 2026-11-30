@@ -49,8 +49,8 @@
   <a href="/" class="mob-link active"><i class="ti ti-home"></i> Home</a>
   <a href="#" class="mob-link" data-rdca-alerts><i class="ti ti-bell"></i> Match-Day Alerts</a>
   <div class="mob-group">Competitions</div>
-  <a href="/senior-men" class="mob-link"><i class="ti ti-trophy"></i> Senior Men</a>
-  <a href="/senior-women" class="mob-link"><i class="ti ti-cricket"></i> Senior Women</a>
+  <a href="/senior-men" class="mob-link"><i class="ti ti-trophy"></i> Seniors</a>
+  <a href="/senior-women" class="mob-link"><i class="ti ti-cricket"></i> Women's</a>
   <a href="/juniors" class="mob-link"><i class="ti ti-friends"></i> Juniors</a>
   <a href="/match-centre" class="mob-link"><i class="ti ti-scoreboard"></i> Match Centre</a>
   <a href="/umpires" class="mob-link"><i class="ti ti-whistle"></i> Umpires</a>
@@ -83,8 +83,8 @@
       <div class="nav-item">
         <a class="nav-link nav-drop-toggle" href="/senior-men">Cricket <i class="ti ti-chevron-down" style="font-size:12px"></i></a>
         <div class="nav-drop">
-          <a href="/senior-men">Senior Men</a>
-          <a href="/senior-women">Senior Women</a>
+          <a href="/senior-men">Seniors</a>
+          <a href="/senior-women">Women's</a>
           <a href="/juniors">Juniors</a>
           <a href="/cricket-blast">Cricket Blast</a>
           <a href="/veterans">Veterans</a>
@@ -176,7 +176,7 @@
     </div>
     <div>
       <div style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:.8px;color:rgba(255,255,255,.66);margin-bottom:12px;text-transform:uppercase">Competitions</div>
-      <a class="f-link" href="/match-centre">Match Centre</a><a class="f-link" href="/senior-men">Senior Men</a><a class="f-link" href="/senior-women">Senior Women</a><a class="f-link" href="/juniors">Juniors</a><a class="f-link" href="/veterans">Veterans</a><a class="f-link" href="/community-big-bash">T20 Big Bash</a>
+      <a class="f-link" href="/match-centre">Match Centre</a><a class="f-link" href="/senior-men">Seniors</a><a class="f-link" href="/senior-women">Women's</a><a class="f-link" href="/juniors">Juniors</a><a class="f-link" href="/veterans">Veterans</a><a class="f-link" href="/community-big-bash">T20 Big Bash</a>
     </div>
     <div>
       <div style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:.8px;color:rgba(255,255,255,.66);margin-bottom:12px;text-transform:uppercase">Club &amp; Community</div>

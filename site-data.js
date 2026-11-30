@@ -1736,7 +1736,7 @@ window.RDCA_DATA = {
   ],
   "sections": {
     "seniorMen": {
-      "title": "Senior Men",
+      "title": "Seniors",
       "icon": "ti-trophy",
       "blurb": "RDCA senior men's grade cricket — the core Saturday competition across divisions.",
       "playhqKey": "seniors",
@@ -1775,7 +1775,7 @@ window.RDCA_DATA = {
       ]
     },
     "seniorWomen": {
-      "title": "Senior Women",
+      "title": "Women's",
       "icon": "ti-cricket",
       "blurb": "RDCA senior women's competition — Women's East and associated grades.",
       "playhqKey": "womens",
