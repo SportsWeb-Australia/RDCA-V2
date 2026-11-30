@@ -1562,24 +1562,23 @@ window.RDCA_DATA = {
       ],
       "real": true,
       "site": "http://www.wsccdevils.com.au",
-      "phone": "9801 5142",
-      "postal": "PO Box 340 Warrandyte 3113",
+      "noClubPhone": true,
+      "postal": "29-39 Tyner Road, Wantirna South 3152",
       "melways": "63 K12 W",
-      "seniors": {
-        "name": "Peter Crow",
-        "phone": "0408 597 479"
-      },
-      "juniors": {
-        "name": "Guy Ballard",
-        "phone": "0417 501 646"
-      },
+      "contacts": [
+        { "role": "President", "name": "Andrew Jorgensen", "phone": "0402 289 660" },
+        { "role": "Secretary", "name": "Tony Gawne", "phone": "0418 885 993" },
+        { "role": "Women's Contact", "name": "Bek Bell", "phone": "0414 499 580" },
+        { "role": "Junior Contact", "name": "Scott Charles", "phone": "0411 292 130" },
+        { "role": "PlayHQ Contact", "name": "Rodney Morrissey", "phone": "0409 183 875" }
+      ],
       "code": "WSO",
       "established": "1977/78",
       "ground": "Walker Reserve",
-      "suburb": "Wantirna",
-      "email": "wso@rdca.com",
+      "suburb": "Wantirna South",
+      "email": "wantirnasouthcricketclub@gmail.com",
       "dbId": "33",
-      "mapQuery": "Walker Reserve, Wantirna, Victoria, Australia"
+      "mapQuery": "Walker Reserve, Wantirna South, Victoria, Australia"
     },
     {
       "key": "warrandyte",
