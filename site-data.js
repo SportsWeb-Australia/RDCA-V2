@@ -1161,7 +1161,7 @@ window.RDCA_DATA = {
       "real": true,
       "site": "http://www.lilydalecc.vic.cricket.com.au",
       "phone": "9735 0270",
-      "postal": "PO Box 321 Lilydale 3140",
+      "postal": "PO Box 337 Lilydale 3140",
       "melways": "38 E4",
       "seniors": {
         "name": "Jodie Goodlet",
