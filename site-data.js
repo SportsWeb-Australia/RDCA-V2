@@ -2626,7 +2626,7 @@ window.RDCA_DATA = {
       "real": true
     },
     {
-      "title": "Big Bash (Over 40s T20) Rules 2026",
+      "title": "Big Bash (Over 40s T20) Rules 2026-27",
       "cat": "Veterans",
       "sec": "veteran",
       "url": "/docs/Big-Bash-Over-40s-T20-Rules-2026.pdf",
