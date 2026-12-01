@@ -2592,6 +2592,15 @@ window.RDCA_DATA = {
       "real": true
     },
     {
+      "title": "Tribunal & Investigation Framework",
+      "cat": "Policies",
+      "sec": "general",
+      "url": "/docs/RDCA-Tribunal-Investigation-Framework.pdf",
+      "type": "pdf",
+      "icon": "ti-gavel",
+      "real": true
+    },
+    {
       "title": "Senior Rules 2026-27",
       "cat": "Seniors",
       "sec": "senior",

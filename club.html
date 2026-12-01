@@ -143,7 +143,7 @@
           fact("ti-world","Website", c.site ? '<a href="'+esc(c.site)+'" target="_blank" rel="noopener">'+esc(c.site.replace(/^https?:\/\//,""))+'</a>' : ptbc) +
           fact("ti-ball-baseball","PlayHQ", '<a href="https://www.playhq.com/cricket-australia/org/ringwood-and-district-cricket-association" target="_blank" rel="noopener">Current contacts &amp; ground &rarr;</a>') +
           (c.email ? fact("ti-mail","Email", '<a href="mailto:'+esc(c.email)+'">'+esc(c.email)+'</a>') : "") +
-          (c.phone ? fact("ti-phone","Club Rooms", '<a href="tel:'+esc(c.phone.replace(/\s/g,""))+'">'+esc(c.phone)+'</a>') : (c.noClubPhone ? "" : fact("ti-phone","Club Rooms", ptbc))) +
+          (c.phone ? fact("ti-phone","Club Rooms", '<a href="tel:'+esc(c.phone.replace(/\s/g,""))+'">'+esc(c.phone)+'</a>') : "") +
           (c.seniors ? fact("ti-user","Seniors Contact", esc(c.seniors.name)+' &middot; <a href="tel:'+esc(c.seniors.phone.replace(/\s/g,""))+'">'+esc(c.seniors.phone)+'</a>') : "") +
           (c.juniors ? fact("ti-users","Juniors Contact", esc(c.juniors.name)+' &middot; <a href="tel:'+esc(c.juniors.phone.replace(/\s/g,""))+'">'+esc(c.juniors.phone)+'</a>') : "") +
           (c.contact ? fact("ti-user","Contact", esc(c.contact.name)+' &middot; <a href="tel:'+esc(c.contact.phone.replace(/\s/g,""))+'">'+esc(c.contact.phone)+'</a>') : "") +
