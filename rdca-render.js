@@ -981,6 +981,28 @@
           }
           function gradeCmp(a, b){ var ka = gradeKey(a.grade), kb = gradeKey(b.grade), i; for (i = 0; i < 4; i++){ if (ka[i] !== kb[i]) return ka[i] - kb[i]; } return String(a.grade || "").localeCompare(String(b.grade || "")); }
           data.comps.forEach(function (c){ ["last", "current"].forEach(function (ph){ if (c[ph] && Array.isArray(c[ph].grades)) c[ph].grades.sort(gradeCmp); }); });
+          // Full Match Centre only: lift the Over-40s Veterans T20 into its own comp tab.
+          // Built from the real Vets T20 grade(s) in the feed; if those exist only for last
+          // season, this comp carries that season and renders without a "Live" badge.
+          if (wantLeaders) {
+            var VET_RE = /vet/i;
+            function pullVets(ph) {
+              var out = [];
+              data.comps.forEach(function (c) {
+                var se = c[ph]; if (!se || !Array.isArray(se.grades)) return;
+                se.grades.forEach(function (g) { if (VET_RE.test(g.grade || "")) out.push({ g: g, season: se.season }); });
+              });
+              return out;
+            }
+            var vCur = pullVets("current"), vLast = pullVets("last");
+            if (vCur.length || vLast.length) {
+              var vc = { key: "Veterans T20" };
+              if (vCur.length) vc.current = { season: vCur[0].season, grades: vCur.map(function (x) { return x.g; }) };
+              if (vLast.length) vc.last = { season: vLast[0].season, grades: vLast.map(function (x) { return x.g; }) };
+              vc._lastOnly = !vCur.length;   // only last-season data is available
+              data.comps.push(vc);
+            }
+          }
           function n(x) { return x == null ? "&ndash;" : String(x); }
           function pc(x) { return x == null ? "&ndash;" : (Math.round(x * 1000) / 1000); }
           var ci = 0, gi = 0, giR = 0, giF = 0, giP = 0;   // gi=ladder, giR=results, giF=fixtures, giP=top performers (independent grade selects)
@@ -1078,7 +1100,7 @@
             var gR = gs[giR] || { ladder: [], results: [], fixtures: [] };
             var gF = gs[giF] || { ladder: [], results: [], fixtures: [] };
             var gP = gs[giP] || { ladder: [], results: [], fixtures: [] };
-            var note = useCurrent
+            var note = (useCurrent && !comp._lastOnly)
               ? '<span class="phb-live"><i class="phb-dot"></i> Live</span> ' + esc(season.season)
               : esc(season.season) + ' <span class="phb-last">last season &middot; final ladders &amp; results</span>';
 
@@ -1173,6 +1195,10 @@
                     '</div>' +
                     '<div class="phb-key"><b>Dismissals key:</b> <span class="phb-key-i">c</span> caught &middot; <span class="phb-key-i">st</span> stumped &middot; <span class="phb-key-i">ro</span> run out</div>';
                 }).catch(function () { });
+            } else if (wantLeaders) {
+              // No PlayHQ grade id (e.g. a last-season grade) -> no leaderboard feed; replace the spinner.
+              var _ldr = mount.querySelector("#phb-ldr");
+              if (_ldr) _ldr.innerHTML = '<p class="phb-empty"><i class="ti ti-cricket"></i> Player stats appear once matches are scored.</p>';
             }
           }
           // Remember the visitor's last competition + grades on the full Match Centre hub.
