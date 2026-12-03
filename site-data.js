@@ -2601,6 +2601,15 @@ window.RDCA_DATA = {
       "real": true
     },
     {
+      "title": "Cricket Ball Order Form 2026/27",
+      "cat": "Forms & Rules",
+      "sec": "general",
+      "url": "/docs/Cricket-Ball-Order-Form-2026-27.pdf",
+      "type": "pdf",
+      "icon": "ti-file-text",
+      "real": true
+    },
+    {
       "title": "Senior Rules 2026-27",
       "cat": "Seniors",
       "sec": "senior",
