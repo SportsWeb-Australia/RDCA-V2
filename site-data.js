@@ -2733,14 +2733,6 @@ window.RDCA_DATA = {
       "real": true
     },
     {
-      "title": "Cricket Ball Order Form 2024/25",
-      "cat": "Veterans",
-      "url": "/docs/Cricket-Ball-Order-Form-2024-25.pdf",
-      "type": "pdf",
-      "icon": "ti-file-text",
-      "real": true
-    },
-    {
       "title": "Ball Ordering Instructions",
       "cat": "Veterans",
       "url": "/docs/Ball-Ordering-Instructions.pdf",
@@ -2821,14 +2813,6 @@ window.RDCA_DATA = {
       "cat": "Women's",
       "url": "/docs/MyCricket-Results-Entry-Guide.pdf",
       "type": "pdf",
-      "icon": "ti-file-text",
-      "real": true
-    },
-    {
-      "title": "Cricket Ball Order Form 2025/26",
-      "cat": "Women's",
-      "url": "/docs/Cricket-Ball-Order-Form-2025-26.pdf",
-      "type": "doc",
       "icon": "ti-file-text",
       "real": true
     },
