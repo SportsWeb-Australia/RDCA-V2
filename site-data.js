@@ -2817,14 +2817,6 @@ window.RDCA_DATA = {
       "real": true
     },
     {
-      "title": "Ball Ordering Instructions",
-      "cat": "Women's",
-      "url": "/docs/Ball-Ordering-Instructions.pdf",
-      "type": "pdf",
-      "icon": "ti-file-text",
-      "real": true
-    },
-    {
       "title": "Business Continuity Plan",
       "cat": "Women's",
       "url": "/docs/Business-Continuity-Plan.pdf",
