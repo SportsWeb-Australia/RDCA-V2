@@ -121,9 +121,22 @@
   panel.append(el('header', { class: 'head' }, [el('img', { src: '/rdca-logo.png', alt: '' }), el('div', { class: 'title' }, [el('strong', { text: NAME }), el('span', { text: 'Answers from the RDCA website' })]), closeBtn]), log, suggest, note, form);
   root.append(bubble, panel);
 
-  // Keep the site's back-to-top button clear of the bubble.
-  function liftToTop() { var t = document.getElementById('rdcaToTop'); if (t) t.style.bottom = '86px'; }
-  liftToTop(); setTimeout(liftToTop, 500);
+  // Keep the site's back-to-top button (pwa.js, #rdcaToTop) clear of the bubble: stack it above with a clear gap,
+  // measured from the bubble's real height, and re-applied if the button is added later or the window resizes.
+  var GAP = 16;
+  function liftToTop() {
+    var t = document.getElementById('rdcaToTop');
+    if (!t || bubble.hidden) return !!t;
+    var r = bubble.getBoundingClientRect(), base = window.innerHeight - r.bottom;
+    if (r.height) t.style.bottom = Math.round(base + r.height + GAP) + 'px';
+    return true;
+  }
+  if (!liftToTop()) {
+    var mo = new MutationObserver(function () { if (liftToTop()) mo.disconnect(); });
+    mo.observe(document.body, { childList: true });
+    setTimeout(function () { mo.disconnect(); }, 15000);
+  }
+  window.addEventListener('resize', liftToTop);
 
   var busy = false, asked = false, meta = null;
   function setSuggestions(list) {
