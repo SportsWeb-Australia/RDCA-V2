@@ -1,0 +1,1078 @@
+{
+ "generated": "2026-12-07",
+ "name": "Ringwood & District Cricket Association",
+ "short": "RDCA",
+ "email": "admin@rdca.com",
+ "links": {
+  "fixtures": "competition",
+  "contact": "contact",
+  "privacy": "privacy-policy",
+  "childSafety": "child-safety",
+  "playhq": "https://www.playhq.com/cricket-australia/org/ringwood-and-district-cricket-association"
+ },
+ "chunks": [
+  {
+   "id": "about",
+   "title": "About the RDCA",
+   "path": "about",
+   "keywords": "about association history established founded",
+   "lines": [
+    "Ringwood & District Cricket Association (RDCA) was established in 1892."
+   ]
+  },
+  {
+   "id": "comp-seniors",
+   "title": "RDCA Seniors",
+   "path": "match-centre",
+   "keywords": "competition grades divisions shield format",
+   "lines": [
+    "The senior competition runs across Premier Shield tiers and lettered grades. Fixtures, results and ladders for every grade are on PlayHQ.",
+    "Premier Tiers: Premier 1.1 (Pat Meehan Shield)",
+    "Premier Tiers: Premier 1.2 (Bill Wilkins Cup)",
+    "Premier Tiers: Premier 1.3 (Stuart Newey Plate)",
+    "Premier Tiers: Premier 1.4 (Steve Pascoe Shield)",
+    "Premier Tiers: Premier 1.5 (Bill Stafford Shield)",
+    "Premier Tiers: Premier 2.1 (Ian Spencer Shield)",
+    "Premier Tiers: Premier 2.2 (David Beatty Shield)",
+    "Premier Tiers: Premier 2.3 (Timothy Court Shield)",
+    "Premier Tiers: Premier 2.4 (Greg Mitchell Shield)",
+    "Premier Tiers: Premier 2.5 (D-J Strachan Shield)",
+    "Lettered Grades: A Grade (Neil Tull Shield)",
+    "Lettered Grades: B Grade (Ann Pascoe Shield)",
+    "Lettered Grades: C Grade (Adrian Hammond Shield)",
+    "Lettered Grades: D Grade (Stuart Minetti Shield)",
+    "Lettered Grades: E Grade (Ian Dench Shield)",
+    "Lettered Grades: F Grade (Tony Gawne Shield)",
+    "Lettered Grades: G Grade (Gregor Mason Shield)",
+    "Lettered Grades: H Grade (Graeme Seymour Shield)",
+    "Lettered Grades: I Grade",
+    "Lettered Grades: J Grade",
+    "Lettered Grades: K Grade",
+    "Lettered Grades: L Grade",
+    "T20: RDCA T20 Big Bash '26"
+   ]
+  },
+  {
+   "id": "comp-juniors",
+   "title": "RDCA Juniors",
+   "path": "match-centre",
+   "keywords": "competition grades divisions shield format",
+   "lines": [
+    "Age-group cricket across the region — Friday-night Under 12s and Mini Bash, Saturday Under 14 & Under 16, Wednesday T20 and the Sunday girls' competition.",
+    "Under 12 — Friday: U12 - 1 (Timothy Court Shield)",
+    "Under 12 — Friday: U12 - 2 (Roy Baldwin Shield)",
+    "Under 12 — Friday: U12 - 3 (Noel Jones)",
+    "Under 12 — Friday: U12 - 4 (Noel Jones)",
+    "Under 12 — Friday: U12 - 5 (Noel Jones)",
+    "Under 12 — Friday: U12 - 6 (Noel Jones)",
+    "Under 12 — Friday: U12 - 7 (Noel Jones)",
+    "Under 12 — Friday: U12 - 8 (Noel Jones)",
+    "Under 12 — Friday: U12 - 9 (Noel Jones)",
+    "Under 14 — Saturday: U14 - 1 (Jeff Luscombe Shield)",
+    "Under 14 — Saturday: U14 - 2 (Alan L Reidy Shield)",
+    "Under 14 — Saturday: U14 - 3 (Saxon Sports)",
+    "Under 14 — Saturday: U14 - 4 (Saxon Sports)",
+    "Under 14 — Saturday: U14 - 5 (Saxon Sports)",
+    "Under 14 — Saturday: U14 - 6 (Saxon Sports)",
+    "Under 16 — Saturday: U16 - 1 (Bill Wilkins Shield)",
+    "Under 16 — Saturday: U16 - 2 (John Springett Shield)",
+    "Under 16 — Saturday: U16 - 3 (Saxon Sports)",
+    "Under 16 — Saturday: U16 - 4 (Saxon Sports)",
+    "Under 16 — Saturday: U16 - 5 (Saxon Sports)",
+    "Mini Bash — Under 10 (Friday): Mini Bash - Knox (Noel Jones)",
+    "Mini Bash — Under 10 (Friday): Mini Bash - Maroondah/Maningham-1 (Noel Jones)",
+    "Mini Bash — Under 10 (Friday): Mini Bash - Maroondah/Manningham-2 (Noel Jones)",
+    "Mini Bash — Under 10 (Friday): Mini Bash - Maroondah/Yarra Valley (Noel Jones)",
+    "Mini Bash — Under 10 (Friday): Mini Bash - Yarra Valley -1 (Noel Jones)",
+    "Mini Bash — Under 10 (Friday): Mini Bash - Yarra Valley -2 (Noel Jones)",
+    "T20 — Wednesday: U14 T20",
+    "T20 — Wednesday: U18 T20",
+    "Girls — Sunday: Girls Stage 1 - Spirit (OTLR)",
+    "Girls — Sunday: Girls Stage 1 - Stars (OTLR)",
+    "Girls — Sunday: Girls Stage 2 - Spirit (OTLR)",
+    "Girls — Sunday: Girls Stage 2 - Stars (OTLR)",
+    "Girls — Sunday: Girls Stage 3 (Mandy Dolman Shield)"
+   ]
+  },
+  {
+   "id": "comp-womens",
+   "title": "RDCA Women's",
+   "path": "match-centre",
+   "keywords": "competition grades divisions shield format",
+   "lines": [
+    "The RDCA women's competition, played in the Women's East competition across A to E grades.",
+    "Women's East: Women's A Grade",
+    "Women's East: Women's B Grade",
+    "Women's East: Women's C Grade",
+    "Women's East: Women's D Grade",
+    "Women's East: Women's E Grade"
+   ]
+  },
+  {
+   "id": "section-seniorMen",
+   "title": "Seniors",
+   "path": "senior-men",
+   "keywords": "Seniors seniorMen",
+   "lines": [
+    "RDCA senior men's grade cricket — the core Saturday competition across divisions.",
+    "Senior cricket is the heart of the RDCA — the traditional Saturday competition contested across multiple grades, from Premier Division through the lower divisions.",
+    "Clubs field teams to suit players of every standard, from those chasing premierships to weekend social cricketers."
+   ]
+  },
+  {
+   "id": "section-seniorWomen",
+   "title": "Women's",
+   "path": "senior-women",
+   "keywords": "Women's seniorWomen",
+   "lines": [
+    "RDCA senior women's competition — Women's East and associated grades.",
+    "Women’s cricket in the RDCA is played in the East competition, offering a welcoming and competitive environment for women and girls to take up or continue playing.",
+    "New players of all experience levels are encouraged to get involved through their local club."
+   ]
+  },
+  {
+   "id": "section-juniors",
+   "title": "Juniors",
+   "path": "juniors",
+   "keywords": "Juniors juniors",
+   "lines": [
+    "Junior cricket across boys' and girls' age groups, including representative pathways.",
+    "RDCA junior cricket caters for boys and girls across a range of age groups, from entry-level formats through to under-17s.",
+    "Alongside weekly club fixtures, the Association runs representative (rep) team pathways that give talented juniors the chance to test themselves against the best in the region."
+   ]
+  },
+  {
+   "id": "section-seniors",
+   "title": "Seniors",
+   "path": "seniors",
+   "keywords": "Seniors seniors",
+   "lines": [
+    "RDCA senior grade cricket — the core Saturday competition across divisions.",
+    "Senior cricket is the heart of the RDCA — the traditional Saturday competition contested across multiple grades, from Premier Division through the lower divisions.",
+    "Clubs field teams to suit players of every standard, from those chasing premierships to weekend social cricketers."
+   ]
+  },
+  {
+   "id": "section-veterans",
+   "title": "Veterans",
+   "path": "veterans",
+   "keywords": "Veterans veterans",
+   "lines": [
+    "Veterans cricket for older players who want to keep enjoying the game.",
+    "RDCA Veterans cricket is an Over-40s Big Bash — a relaxed Twenty20 format for players who want to keep enjoying the game in their later cricketing years.",
+    "Teams nominate each season, and players of all backgrounds are welcome.",
+    "Forms: Team Nomination (2026) &middot; Big Bash T20 Rules (2026) ."
+   ]
+  },
+  {
+   "id": "section-womens",
+   "title": "Women's",
+   "path": "womens",
+   "keywords": "Women's womens",
+   "lines": [
+    "Women's cricket in the RDCA, played in the East competition.",
+    "Women’s cricket in the RDCA is played in the East competition, offering a welcoming and competitive environment for women and girls to take up or continue playing.",
+    "New players of all experience levels are encouraged to get involved through their local club."
+   ]
+  },
+  {
+   "id": "news-junior-team-of-the-round-r5-6",
+   "title": "Junior Team of the Round — Rounds 5 & 6",
+   "path": "article?slug=junior-team-of-the-round-r5-6",
+   "keywords": "news Juniors",
+   "lines": [
+    "Junior Team of the Round — Rounds 5 & 6 (2026-11-27): The RDCA Junior Team of the Round for Rounds 5 & 6 — congratulations to all 11 selected players across the junior competition."
+   ]
+  },
+  {
+   "id": "news-mental-health-round",
+   "title": "Let's Change the Game for Mental Health",
+   "path": "article?slug=mental-health-round",
+   "keywords": "news Association",
+   "lines": [
+    "Let's Change the Game for Mental Health (2026-11-17): RDCA clubs get behind a mental health round — read the post to see how your club can take part."
+   ]
+  },
+  {
+   "id": "news-womens-around-the-grounds",
+   "title": "Around the Grounds — RDCA Women's Cricket",
+   "path": "article?slug=womens-around-the-grounds",
+   "keywords": "news Women's",
+   "lines": [
+    "Around the Grounds — RDCA Women's Cricket (2026-11-16): A great afternoon of women's cricket across the RDCA, with plenty of action around the competition."
+   ]
+  },
+  {
+   "id": "news-junior-team-of-the-round-r5-6",
+   "title": "Junior Team of the Round — Rounds 5 & 6",
+   "path": "news",
+   "keywords": "news Juniors",
+   "lines": [
+    "Junior Team of the Round — Rounds 5 & 6 (2026-11-27):"
+   ]
+  },
+  {
+   "id": "news-womens-around-the-grounds",
+   "title": "Around the Grounds — RDCA Women’s Cricket",
+   "path": "news",
+   "keywords": "news Women’s Cricket",
+   "lines": [
+    "Around the Grounds — RDCA Women’s Cricket (2026-11-18):"
+   ]
+  },
+  {
+   "id": "news-mental-health-round",
+   "title": "Let’s Change the Game for Mental Health",
+   "path": "news",
+   "keywords": "news Community",
+   "lines": [
+    "Let’s Change the Game for Mental Health (2026-11-18):"
+   ]
+  },
+  {
+   "id": "news-Grand Final wrap: Premier Division decided in a thriller",
+   "title": "Grand Final wrap: Premier Division decided in a thriller",
+   "path": "https://www.rdca.com",
+   "keywords": "news Finals",
+   "lines": [
+    "Grand Final wrap: Premier Division decided in a thriller (Apr 2025):"
+   ]
+  },
+  {
+   "id": "news-RDCA representative squads announced for 2024/25",
+   "title": "RDCA representative squads announced for 2024/25",
+   "path": "https://www.rdca.com",
+   "keywords": "news Representative",
+   "lines": [
+    "RDCA representative squads announced for 2024/25 (Nov 2024):"
+   ]
+  },
+  {
+   "id": "news-Life Membership awarded at annual presentation night",
+   "title": "Life Membership awarded at annual presentation night",
+   "path": "https://www.rdca.com",
+   "keywords": "news Association",
+   "lines": [
+    "Life Membership awarded at annual presentation night (May 2024):"
+   ]
+  },
+  {
+   "id": "news-Junior Blast program returns for summer",
+   "title": "Junior Blast program returns for summer",
+   "path": "https://www.rdca.com",
+   "keywords": "news Juniors",
+   "lines": [
+    "Junior Blast program returns for summer (Oct 2024):"
+   ]
+  },
+  {
+   "id": "news-Umpire panel expands ahead of the new season",
+   "title": "Umpire panel expands ahead of the new season",
+   "path": "https://www.rdca.com",
+   "keywords": "news Umpires",
+   "lines": [
+    "Umpire panel expands ahead of the new season (Sep 2024):"
+   ]
+  },
+  {
+   "id": "news-Women's competition grows to record numbers",
+   "title": "Women's competition grows to record numbers",
+   "path": "https://www.rdca.com",
+   "keywords": "news Women's",
+   "lines": [
+    "Women's competition grows to record numbers (Aug 2024):"
+   ]
+  },
+  {
+   "id": "news-covid-safe-help-is-here",
+   "title": "Covid safe help is here",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Covid safe help is here (Oct 27, 2020): Check out the signboard and products available from Guardian. Contact guardian@retailings.com.au to organise your personalised signage. A great way to promote your sponso…"
+   ]
+  },
+  {
+   "id": "news-exciting-news",
+   "title": "Exciting News,",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Exciting News, (Oct 27, 2020): We have a New Sponsor / Website designer. Sarah from Fusion Graphic Arts has been building a new user friendly site for us over the last month. Check out all the features…"
+   ]
+  },
+  {
+   "id": "news-more-covid-products-70-alcohol-wipes",
+   "title": "More Covid products - 70% Alcohol wipes",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "More Covid products - 70% Alcohol wipes (Oct 27, 2020): Thank you to AFT for supplying a great product for our clubs to purchase. and congratulations to Wonga Park on winning a box of 1000 wipes."
+   ]
+  },
+  {
+   "id": "news-thank-you-craig-from-trackon",
+   "title": "Thank you Craig from Trackon.",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Thank you Craig from Trackon. (Oct 27, 2020): Fantastic Covid safe packs at reduced pricing for our clubs."
+   ]
+  },
+  {
+   "id": "news-umpires-wanted",
+   "title": "Umpires wanted",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Umpires wanted (Oct 27, 2020): We welcome enquiries from anyone looking to get involved umpiring."
+   ]
+  },
+  {
+   "id": "news-welcome-to-new-sponsor-all-weather-mini-diggers-great-to-have-you-on-board-for-20-21",
+   "title": "Welcome to new sponsor All Weather Mini Diggers, great to have you on board for 20/21",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Welcome to new sponsor All Weather Mini Diggers, great to have you on board for 20/21 (Oct 27, 2020): This post was published on the old site as an image with no accompanying text."
+   ]
+  },
+  {
+   "id": "news-who-wants-to-be-on-a-magazine-cover",
+   "title": "Who wants to be on a Magazine Cover",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Who wants to be on a Magazine Cover (Oct 27, 2020): Association sponsor Field of View Sports Photography will be offering a new product this season. Check out the Magazine cover prints! When you order this product you auto…"
+   ]
+  },
+  {
+   "id": "news-thank-you-mandy",
+   "title": "Thank you Mandy",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Thank you Mandy (Aug 21, 2020): This post was published on the old site as an image with no accompanying text."
+   ]
+  },
+  {
+   "id": "news-rdca-saxon-sports-supporting-the-mukti-australia-cricket-project",
+   "title": "RDCA & SAXON SPORTS supporting the Mukti Australia Cricket Project",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "RDCA & SAXON SPORTS supporting the Mukti Australia Cricket Project (Aug 10, 2020): Mukti Australia is a Christian organisation seeking to provide hope and a better future for disadvantaged woman and children. The RDCA and Saxon Sports are joining forces…"
+   ]
+  },
+  {
+   "id": "news-ringwood-district-cricket-association",
+   "title": "Ringwood & District Cricket Association Merger with Yarra Valley CA - Special Meeting",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Ringwood & District Cricket Association Merger with Yarra Valley CA - Special Meeting (Aug 10, 2020): Special General Meeting Outcome Ringwood & District Cricket Association - Special General Meeting Outcome - August 2020 On the back on the Yarra Valley Cricket Associatio…"
+   ]
+  },
+  {
+   "id": "news-celebration-wine-available-100-years-for-the-rdca",
+   "title": "Celebration Wine available 100 years for the RDCA",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Celebration Wine available 100 years for the RDCA (Aug 1, 2020): This post was published on the old site as an image with no accompanying text."
+   ]
+  },
+  {
+   "id": "news-check-out-saxon-s-online-store",
+   "title": "Check out Saxon's online Store",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Check out Saxon's online Store (Jul 23, 2020): This post was published on the old site as an image with no accompanying text."
+   ]
+  },
+  {
+   "id": "news-junior-trophy-collection",
+   "title": "Junior Trophy Collection",
+   "path": "news",
+   "keywords": "news ",
+   "lines": [
+    "Junior Trophy Collection (Jul 2, 2020): This post was published on the old site as an image with no accompanying text."
+   ]
+  },
+  {
+   "id": "event-awards-night",
+   "title": "RDCA Annual Awards Night",
+   "path": "event?slug=awards-night",
+   "keywords": "event events Association Event",
+   "lines": [
+    "RDCA Annual Awards Night: Saturday 28 January 2027, 6:30 PM – 11:00 PM, Ringwood Function Centre, Ringwood, Victoria."
+   ]
+  },
+  {
+   "id": "event-secretary-forum",
+   "title": "Club Secretary Forum",
+   "path": "event?slug=secretary-forum",
+   "keywords": "event events Administration",
+   "lines": [
+    "Club Secretary Forum: Friday 31 January 2027, 7:00 PM – 8:30 PM, RDCA Offices, Ringwood, Ringwood, Victoria."
+   ]
+  },
+  {
+   "id": "event-premier-finals",
+   "title": "RDCA Premier Division Finals",
+   "path": "event?slug=premier-finals",
+   "keywords": "event events Finals Cricket",
+   "lines": [
+    "RDCA Premier Division Finals: Saturday 14 February 2027, From 10:00 AM, Ringwood Reserve, Ringwood, Victoria."
+   ]
+  },
+  {
+   "id": "docs-Juniors",
+   "title": "Juniors documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Juniors",
+   "lines": [
+    "Junior Code of Conduct: https://rdca.com/docs/RDCA-Code-of-Conduct.pdf",
+    "Junior Rules 2026-27: https://rdca.com/docs/Junior-Rules-2026-27.pdf"
+   ]
+  },
+  {
+   "id": "docs-Forms & Rules",
+   "title": "Forms & Rules documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Forms & Rules",
+   "lines": [
+    "Clearances & Transfers Guide: https://rdca.com/docs/Clearances-Transfers-Guide.pdf",
+    "Cricket Ball Order Form 2026/27: https://rdca.com/docs/Cricket-Ball-Order-Form-2026-27.pdf",
+    "Adverse Weather Policy 2026-27: https://rdca.com/docs/Adverse-Weather-Policy-2026-27.pdf",
+    "Clearances & Transfers Guide: https://rdca.com/docs/Clearances-Transfers-Guide.pdf"
+   ]
+  },
+  {
+   "id": "docs-Conduct & Safety",
+   "title": "Conduct & Safety documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Conduct & Safety",
+   "lines": [
+    "Member Protection By Law: https://rdca.com/docs/Member-Protection-By-Law.pdf",
+    "Member Protection Policy: https://rdca.com/docs/Member-Protection-Policy.pdf"
+   ]
+  },
+  {
+   "id": "docs-Child Safety",
+   "title": "Child Safety documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Child Safety",
+   "lines": [
+    "Children & Young People Policy: https://resources.playcommunity.pulselive.com/playcommunity/document/2024/11/27/9ddd3384-e1e0-4488-9d3a-dc25eaeefa71/Australian-Cricket-s-Policy-for-Safeguarding-Children-Young-People.pdf",
+    "Looking After Our Kids: https://resources.playcommunity.pulselive.com/playcommunity/document/2024/11/27/7587ce1b-83d1-4c80-aa92-8d085ec1faf0/Australian-Cricket-s-Looking-After-Our-Kids-Code-of-Behaviour.pdf",
+    "Child Safety — Cricket Victoria: https://www.cricketvictoria.com.au/safeguarding/child-safeguarding/"
+   ]
+  },
+  {
+   "id": "docs-Annual Reports",
+   "title": "Annual Reports documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Annual Reports",
+   "lines": [
+    "RDCA Annual Report 2024/25: https://rdca.com/docs/RDCA-Annual-Report-2024-25.pdf",
+    "Hall of Fame Program 2025: https://rdca.com/docs/RDCA-Hall-of-Fame-Program-2025.pdf",
+    "Hall of Fame Induction 2026: https://rdca.com/docs/RDCA-Hall-of-Fame-Induction-2026.pdf",
+    "RDCA Annual Report 2025/26: https://rdca.com/docs/RDCA-Annual-Report-2025-26.pdf"
+   ]
+  },
+  {
+   "id": "docs-Policies",
+   "title": "Policies documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Policies",
+   "lines": [
+    "Tribunal & Investigation Framework: https://rdca.com/docs/RDCA-Tribunal-Investigation-Framework.pdf",
+    "Discipline & Protests Framework 2025/26: https://rdca.com/docs/Discipline-Protests-Framework-2025-26.pdf",
+    "Social Media Policy 2025/26: https://rdca.com/docs/Social-Media-Policy-2025-26.pdf"
+   ]
+  },
+  {
+   "id": "docs-Seniors",
+   "title": "Seniors documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Seniors",
+   "lines": [
+    "Senior Rules 2026-27: https://rdca.com/docs/Senior-Rules-2026-27.pdf"
+   ]
+  },
+  {
+   "id": "docs-Veterans",
+   "title": "Veterans documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Veterans",
+   "lines": [
+    "Veterans Rules: https://rdca.com/docs/Veterans-Rules.pdf",
+    "Big Bash (Over 40s T20) Rules 2026-27: https://rdca.com/docs/Big-Bash-Over-40s-T20-Rules-2026.pdf",
+    "Extreme Conditions Policy: https://rdca.com/docs/Extreme-Conditions-Policy.pdf",
+    "Member Protection By Law: https://rdca.com/docs/Member-Protection-By-Law.pdf",
+    "Member Protection Policy: https://rdca.com/docs/Member-Protection-Policy.pdf",
+    "Clearances & Transfers Guide: https://rdca.com/docs/Clearances-Transfers-Guide.pdf",
+    "Personal Accident Claim Form: https://rdca.com/docs/Personal-Accident-Claim-Form.pdf",
+    "Game Day Checklist: https://rdca.com/docs/Game-Day-Checklist.pdf",
+    "MyCricket Results Entry Guide: https://rdca.com/docs/MyCricket-Results-Entry-Guide.pdf",
+    "Team Nomination Form: https://rdca.com/docs/Team-Nomination-Form.pdf",
+    "Business Continuity Plan: https://rdca.com/docs/Business-Continuity-Plan.pdf",
+    "Club Questionaire: https://rdca.com/docs/Club-Questionaire.pdf",
+    "Ball Ordering Instructions: https://rdca.com/docs/Ball-Ordering-Instructions.pdf",
+    "RDCA Constitution 2025/26: https://rdca.com/docs/RDCA-Constitution-2025-26.pdf"
+   ]
+  },
+  {
+   "id": "docs-Women's",
+   "title": "Women's documents",
+   "path": "documents",
+   "keywords": "documents forms policy pdf download Women's",
+   "lines": [
+    "Women's Rules 2026/27: https://rdca.com/docs/Womens-Rules-2026-27.pdf",
+    "Code of Conduct — Captains 2025/26: https://rdca.com/docs/Code-of-Conduct-Captains-2025-26.pdf",
+    "Code of Conduct — Players 2025/26: https://rdca.com/docs/Code-of-Conduct-Players-2025-26.pdf",
+    "Member Protection By Law: https://rdca.com/docs/Member-Protection-By-Law.pdf",
+    "Member Protection Policy: https://rdca.com/docs/Member-Protection-Policy.pdf",
+    "Clearances & Transfers Guide: https://rdca.com/docs/Clearances-Transfers-Guide.pdf",
+    "MyCricket Results Entry Guide: https://rdca.com/docs/MyCricket-Results-Entry-Guide.pdf",
+    "Business Continuity Plan: https://rdca.com/docs/Business-Continuity-Plan.pdf",
+    "RDCA Constitution 2025/26: https://rdca.com/docs/RDCA-Constitution-2025-26.pdf"
+   ]
+  },
+  {
+   "id": "umpires",
+   "title": "Umpiring",
+   "path": "umpires",
+   "keywords": "umpire umpires umpiring become accreditation training appointments",
+   "lines": [
+    "Umpiring in the RDCA — get involved, get accredited, and access resources.",
+    "About Umpires: https://rdca.com/about-umpires",
+    "Become an Umpire: https://rdca.com/become-an-umpire",
+    "Training: https://rdca.com/umpire-training",
+    "Umpire Documents: https://rdca.com/umpire-documents",
+    "Laws of Cricket (MCC): https://www.lords.org/mcc/the-laws-of-cricket",
+    "Umpire (re)Accreditation: https://www.cricketvictoria.com.au/umpiring/level-two-umpire-accreditation/"
+   ]
+  },
+  {
+   "id": "policy-privacy",
+   "title": "Privacy Policy",
+   "path": "privacy-policy",
+   "keywords": "policy Privacy Policy",
+   "lines": [
+    "Privacy Policy: https://rdca.com/privacy-policy",
+    "This policy and procedures have been developed to ensure that the RDCA complies with the Information Privacy Principles (IPP) contained in the Information Privacy Act 2000.",
+    "The IPP’s in relation to the Association’s activities concern: Collection of data Use and disclosure of data Security of data collected Access to and correction of data Protection of any individuals anonymity These IPP’s have been addressed: in the preamble to the Privacy Act Exemption form (refer RDCA website) that all clubs had their players complete and sign at the commencement of 2006/2007 season or in the Privacy Exemption Statement contained in the player registration form (refer RDCA website) which all new players must complete prior to commencing playing cricket in the Association."
+   ]
+  },
+  {
+   "id": "policy-socialMedia",
+   "title": "Social Media Policy",
+   "path": "social-media",
+   "keywords": "policy Social Media Policy",
+   "lines": [
+    "Social Media Policy: https://www.rdca.com/social-media-policy",
+    "Code of Conduct 21st December 2017 The Ringwood District Cricket Association (RDCA) recognises that social media is an important part of the way members communicate.",
+    "We actively encourage members to participate in social media and share their experiences in cricket."
+   ]
+  },
+  {
+   "id": "policy-goodSports",
+   "title": "Good Sports / Illegal Drug Policy",
+   "path": "good-sports",
+   "keywords": "policy Good Sports / Illegal Drug Policy",
+   "lines": [
+    "Good Sports / Illegal Drug Policy: https://www.rdca.com/good-sports-policy",
+    "The Alcohol and Drug foundation is committed to preventing alcohol and drug harm in communities around the nation.",
+    "By working directly with sporting clubs in the Good Sports program, we empower Australians to reach their full potential by living lives free from alcohol and other drug harm."
+   ]
+  },
+  {
+   "id": "policy-suspended",
+   "title": "Suspended Players",
+   "path": "suspended",
+   "keywords": "policy Suspended Players",
+   "lines": [
+    "Suspended Players: https://www.rdca.com/suspended-players"
+   ]
+  },
+  {
+   "id": "social",
+   "title": "Social media",
+   "path": "social",
+   "keywords": "social media facebook instagram tiktok follow",
+   "lines": [
+    "RDCA: undefined",
+    "Cricket Victoria: undefined",
+    "Cricket Australia: undefined"
+   ]
+  },
+  {
+   "id": "sponsors",
+   "title": "Sponsors",
+   "path": "sponsors",
+   "keywords": "sponsors sponsor partners sponsorship",
+   "lines": [
+    "RDCA sponsors: Your Clubroom; Saints Landscaping; Grant Professionals; Altegra; Field of View; Dorset Gardens Hotel; Community Bank Mt Evelyn; Good Sports; Cricket Victoria; Kookaburra Sport; Saxon Sports; Club Builder; McPhail & Partners; Brown & Co Lawyers; MoneyQuest Camberwell; Noel Jones; ChildSafe; Outside the Locker Room; Radio Eastern FM; SportsWeb Australia."
+   ]
+  },
+  {
+   "id": "contact",
+   "title": "Contact",
+   "path": "contact",
+   "keywords": "contact email enquiries get in touch admin",
+   "lines": [
+    "Email the RDCA: admin@rdca.com"
+   ]
+  },
+  {
+   "id": "clubs",
+   "title": "Clubs",
+   "path": "clubs",
+   "keywords": "clubs list member clubs how many",
+   "lines": [
+    "The RDCA has 37 clubs: Ainslie Park CC, Bayswater CC, Boronia CC, Chirnside Park CC, Coldstream CC, Croydon North CC, Croydon Ranges CC, East Ringwood CC, Eastfield CC, Healesville CC, Heatherdale CC, Heathwood CC, Hoddles Creek CC, Kilsyth CC, Lilydale CC, Lusatia Park CC, Montrose CC, Mooroolbark CC, Mt Evelyn CC, North Ringwood CC, Norwood CC, Powelltown CC, Seville CC, South Croydon CC, South Warrandyte CC, St Andrews CC, Templeton CC, Vermont CC, Wandin CC, Wantirna CC, Wantirna South CC, Warrandyte CC, Warranwood CC, Wonga Park CC, Yarra Glen CC, Yarra Junction CC, Glen Waverley Junior Cricket Club."
+   ]
+  }
+ ],
+ "clubs": [
+  {
+   "key": "ainslie park",
+   "name": "Ainslie Park CC",
+   "path": "club?club=ainsliepark",
+   "lines": [
+    "Ainslie Park CC home ground: Ainslie Park, Croydon.",
+    "Ainslie Park CC plays in Division 3.",
+    "Ainslie Park CC was established in 1960/61.",
+    "Ainslie Park CC website: http://www.ainslieparkcc.com.au",
+    "Ainslie Park CC email: apk@rdca.com",
+    "Ainslie Park CC phone: 9879 1882"
+   ]
+  },
+  {
+   "key": "bayswater",
+   "name": "Bayswater CC",
+   "path": "club?club=bayswater",
+   "lines": [
+    "Bayswater CC home ground: Guy Turner Reserve, Bayswater.",
+    "Bayswater CC plays in Division 4.",
+    "Bayswater CC was established in 1968/69.",
+    "Bayswater CC website: http://byp.rdca.com",
+    "Bayswater CC email: byp@rdca.com",
+    "Bayswater CC phone: 9720 7298"
+   ]
+  },
+  {
+   "key": "boronia",
+   "name": "Boronia CC",
+   "path": "club?club=boronia",
+   "lines": [
+    "Boronia CC home ground: Tomore Reserve, Boronia.",
+    "Boronia CC plays in Division 3.",
+    "Boronia CC was established in 1923/24.",
+    "Boronia CC website: https://boroniacc.com.au/",
+    "Boronia CC email: bor@rdca.com",
+    "Boronia CC phone: 9762 7850"
+   ]
+  },
+  {
+   "key": "chirnside park",
+   "name": "Chirnside Park CC",
+   "path": "club?club=chirnsidepark",
+   "lines": [
+    "Chirnside Park CC home ground: Kimberley Reserve, Chirnside Park.",
+    "Chirnside Park CC plays in Division 2.",
+    "Chirnside Park CC was established in 1984/85.",
+    "Chirnside Park CC website: http://chirnsideparkcc.vic.cricket.com.au",
+    "Chirnside Park CC email: csp@rdca.com",
+    "Chirnside Park CC phone: 9726 9304"
+   ]
+  },
+  {
+   "key": "coldstream",
+   "name": "Coldstream CC",
+   "path": "club?club=coldstream",
+   "lines": [
+    "Coldstream CC: home ground not listed on the website.",
+    "Coldstream CC plays in Division 2.",
+    "Coldstream CC website: https://www.facebook.com/coldstreamcc"
+   ]
+  },
+  {
+   "key": "croydon north",
+   "name": "Croydon North CC",
+   "path": "club?club=croydonnorth",
+   "lines": [
+    "Croydon North CC home ground: Hughes Park, Croydon North.",
+    "Croydon North CC plays in Division 2.",
+    "Croydon North CC was established in 1925/26.",
+    "Croydon North CC website: https://www.playhq.com/cricket-australia/org/croydon-north-cricket-club/e72cd0c2",
+    "Croydon North CC email: cnt@rdca.com",
+    "Croydon North CC phone: 9726 7771"
+   ]
+  },
+  {
+   "key": "croydon ranges",
+   "name": "Croydon Ranges CC",
+   "path": "club?club=croydonranges",
+   "lines": [
+    "Croydon Ranges CC home ground: Silcock Reserve, Croydon.",
+    "Croydon Ranges CC plays in Division 5.",
+    "Croydon Ranges CC was established in 1948/49.",
+    "Croydon Ranges CC website: https://www.croydonranges.com.au/",
+    "Croydon Ranges CC email: crr@rdca.com",
+    "Croydon Ranges CC phone: 9723 7706"
+   ]
+  },
+  {
+   "key": "east ringwood",
+   "name": "East Ringwood CC",
+   "path": "club?club=eastringwood",
+   "lines": [
+    "East Ringwood CC home ground: East Ringwood Reserve.",
+    "East Ringwood CC plays in Division 4.",
+    "East Ringwood CC was established in 1926/27.",
+    "East Ringwood CC email: ear@rdca.com",
+    "East Ringwood CC phone: N/A"
+   ]
+  },
+  {
+   "key": "eastfield",
+   "name": "Eastfield CC",
+   "path": "club?club=eastfield",
+   "lines": [
+    "Eastfield CC home ground: Benson Oval, Croydon.",
+    "Eastfield CC plays in Division 5.",
+    "Eastfield CC was established in 1973/74.",
+    "Eastfield CC website: http://esf.rdca.com",
+    "Eastfield CC email: esf@rdca.com",
+    "Eastfield CC phone: 9723 6370"
+   ]
+  },
+  {
+   "key": "healesville",
+   "name": "Healesville CC",
+   "path": "club?club=healesville",
+   "lines": [
+    "Healesville CC: home ground not listed on the website.",
+    "Healesville CC plays in Premier Division.",
+    "Healesville CC website: https://www.facebook.com/Healesville"
+   ]
+  },
+  {
+   "key": "heatherdale",
+   "name": "Heatherdale CC",
+   "path": "club?club=heatherdale",
+   "lines": [
+    "Heatherdale CC: home ground not listed on the website."
+   ]
+  },
+  {
+   "key": "heathwood",
+   "name": "Heathwood CC",
+   "path": "club?club=heathwood",
+   "lines": [
+    "Heathwood CC: home ground not listed on the website.",
+    "Heathwood CC plays in Division 4.",
+    "Heathwood CC website: https://www.heathwood.cc",
+    "Heathwood CC phone: 9720 3632"
+   ]
+  },
+  {
+   "key": "hoddles creek",
+   "name": "Hoddles Creek CC",
+   "path": "club?club=hoddlescreek",
+   "lines": [
+    "Hoddles Creek CC: home ground not listed on the website.",
+    "Hoddles Creek CC plays in Division 3.",
+    "Hoddles Creek CC website: https://whoddlescreekcc"
+   ]
+  },
+  {
+   "key": "kilsyth",
+   "name": "Kilsyth CC",
+   "path": "club?club=kilsyth",
+   "lines": [
+    "Kilsyth CC home ground: Pinks Reserve, Kilsyth.",
+    "Kilsyth CC plays in Division 1.",
+    "Kilsyth CC was established in 1922/23.",
+    "Kilsyth CC website: https://www.kilsythcricketclub.com.au/",
+    "Kilsyth CC email: kil@rdca.com",
+    "Kilsyth CC phone: 9728 8773"
+   ]
+  },
+  {
+   "key": "lilydale",
+   "name": "Lilydale CC",
+   "path": "club?club=lilydale",
+   "lines": [
+    "Lilydale CC home ground: Lilydale Recreation Reserve.",
+    "Lilydale CC plays in Division 1.",
+    "Lilydale CC was established in 1864.",
+    "Lilydale CC website: http://www.lilydalecc.vic.cricket.com.au",
+    "Lilydale CC email: lyd@rdca.com",
+    "Lilydale CC phone: 9735 0270"
+   ]
+  },
+  {
+   "key": "lusatia park",
+   "name": "Lusatia Park CC",
+   "path": "club?club=lusatiapark",
+   "lines": [
+    "Lusatia Park CC: home ground not listed on the website."
+   ]
+  },
+  {
+   "key": "montrose",
+   "name": "Montrose CC",
+   "path": "club?club=montrose",
+   "lines": [
+    "Montrose CC home ground: Montrose Reserve.",
+    "Montrose CC plays in Division 1.",
+    "Montrose CC was established in 1919.",
+    "Montrose CC website: http://montrosecricketclub.org",
+    "Montrose CC email: mtr@rdca.com",
+    "Montrose CC phone: 9761 9690"
+   ]
+  },
+  {
+   "key": "mooroolbark",
+   "name": "Mooroolbark CC",
+   "path": "club?club=mooroolbark",
+   "lines": [
+    "Mooroolbark CC home ground: Mooroolbark Heights Reserve.",
+    "Mooroolbark CC plays in Division 2.",
+    "Mooroolbark CC was established in 1920/21.",
+    "Mooroolbark CC website: https://mooroolbarkcricketclub.com",
+    "Mooroolbark CC email: moo@rdca.com",
+    "Mooroolbark CC phone: 9725 0612"
+   ]
+  },
+  {
+   "key": "mt evelyn",
+   "name": "Mt Evelyn CC",
+   "path": "club?club=mtevelyn",
+   "lines": [
+    "Mt Evelyn CC home ground: Mt Evelyn Reserve.",
+    "Mt Evelyn CC plays in Division 2.",
+    "Mt Evelyn CC was established in 1933/34.",
+    "Mt Evelyn CC website: http://mtevelyncc.vic.cricket.com.au",
+    "Mt Evelyn CC email: mte@rdca.com",
+    "Mt Evelyn CC phone: 9736 3200"
+   ]
+  },
+  {
+   "key": "north ringwood",
+   "name": "North Ringwood CC",
+   "path": "club?club=northringwood",
+   "lines": [
+    "North Ringwood CC home ground: North Ringwood Reserve.",
+    "North Ringwood CC plays in Division 5.",
+    "North Ringwood CC was established in 1935/36.",
+    "North Ringwood CC website: http://northringwoodcc.vic.cricket.com.au",
+    "North Ringwood CC email: nri@rdca.com",
+    "North Ringwood CC phone: 9879 1855"
+   ]
+  },
+  {
+   "key": "norwood",
+   "name": "Norwood CC",
+   "path": "club?club=norwood",
+   "lines": [
+    "Norwood CC home ground: Mullum Reserve, North Ringwood.",
+    "Norwood CC plays in Division 1.",
+    "Norwood CC was established in 1960/61.",
+    "Norwood CC website: https://norwoodcc.org.au",
+    "Norwood CC email: now@rdca.com",
+    "Norwood CC phone: 9879 1082"
+   ]
+  },
+  {
+   "key": "powelltown",
+   "name": "Powelltown CC",
+   "path": "club?club=powelltown",
+   "lines": [
+    "Powelltown CC home ground: 15 Recreation Road, Powelltown VIC 3797.",
+    "Powelltown CC plays in Division 3.",
+    "Powelltown CC website: https://mycricket.cricket.com.au"
+   ]
+  },
+  {
+   "key": "seville",
+   "name": "Seville CC",
+   "path": "club?club=seville",
+   "lines": [
+    "Seville CC: home ground not listed on the website.",
+    "Seville CC plays in Premier Division.",
+    "Seville CC website: https://www.facebook.com/SevilleCricketClub1",
+    "Seville CC phone: 9725 7016"
+   ]
+  },
+  {
+   "key": "south croydon",
+   "name": "South Croydon CC",
+   "path": "club?club=southcroydon",
+   "lines": [
+    "South Croydon CC home ground: Cnr Bayswater Road & Eastfield Road, Croydon South VIC 3136.",
+    "South Croydon CC plays in Division 5.",
+    "South Croydon CC was established in 1952/53.",
+    "South Croydon CC website: https://www.southcroydoncc.com.au/",
+    "South Croydon CC email: scr@rdca.com",
+    "South Croydon CC phone: 9725 7016"
+   ]
+  },
+  {
+   "key": "south warrandyte",
+   "name": "South Warrandyte CC",
+   "path": "club?club=southwarrandyte",
+   "lines": [
+    "South Warrandyte CC home ground: Coleman Reserve, South Warrandyte.",
+    "South Warrandyte CC plays in Division 4.",
+    "South Warrandyte CC was established in 1931/32.",
+    "South Warrandyte CC website: https://www.southwarrandytecc.com",
+    "South Warrandyte CC email: swt@rdca.com",
+    "South Warrandyte CC phone: 9879 9342"
+   ]
+  },
+  {
+   "key": "st andrews",
+   "name": "St Andrews CC",
+   "path": "club?club=standrews",
+   "lines": [
+    "St Andrews CC home ground: J.W. Manson Reserve, Wantirna.",
+    "St Andrews CC plays in Division 3.",
+    "St Andrews CC was established in 1964/65.",
+    "St Andrews CC website: https://standrewscricket.club/",
+    "St Andrews CC email: sta@rdca.com",
+    "St Andrews CC phone: 9887 4174"
+   ]
+  },
+  {
+   "key": "templeton",
+   "name": "Templeton CC",
+   "path": "club?club=templeton",
+   "lines": [
+    "Templeton CC: home ground not listed on the website.",
+    "Templeton CC plays in Division 2.",
+    "Templeton CC was established in 1983/84.",
+    "Templeton CC website: https://www.templetoncricketclub.com",
+    "Templeton CC email: tmp@rdca.com",
+    "Templeton CC phone: 9837 5755"
+   ]
+  },
+  {
+   "key": "vermont",
+   "name": "Vermont CC",
+   "path": "club?club=vermont",
+   "lines": [
+    "Vermont CC home ground: Cnr Canterbury Road & Terrara Road, Vermont VIC 3133.",
+    "Vermont CC website: https://www.vermontcricket.com.au/"
+   ]
+  },
+  {
+   "key": "wandin",
+   "name": "Wandin CC",
+   "path": "club?club=wandin",
+   "lines": [
+    "Wandin CC home ground: 410 Clegg Road, Wandin North VIC 3139.",
+    "Wandin CC plays in Division 5.",
+    "Wandin CC website: https://www.facebook.com/WandinCricketClub/"
+   ]
+  },
+  {
+   "key": "wantirna",
+   "name": "Wantirna CC",
+   "path": "club?club=wantirna",
+   "lines": [
+    "Wantirna CC home ground: Wantirna Reserve.",
+    "Wantirna CC plays in Division 4.",
+    "Wantirna CC was established in 1924/25.",
+    "Wantirna CC website: http://mycricket.cricket.com.au",
+    "Wantirna CC email: wan@rdca.com",
+    "Wantirna CC phone: 9887 3125"
+   ]
+  },
+  {
+   "key": "wantirna south",
+   "name": "Wantirna South CC",
+   "path": "club?club=wantirnasouth",
+   "lines": [
+    "Wantirna South CC home ground: Walker Reserve, Wantirna South.",
+    "Wantirna South CC plays in Division 3.",
+    "Wantirna South CC was established in 1977/78.",
+    "Wantirna South CC website: http://www.wsccdevils.com.au",
+    "Wantirna South CC email: wantirnasouthcricketclub@gmail.com"
+   ]
+  },
+  {
+   "key": "warrandyte",
+   "name": "Warrandyte CC",
+   "path": "club?club=warrandyte",
+   "lines": [
+    "Warrandyte CC home ground: Warrandyte Reserve.",
+    "Warrandyte CC plays in Division 1.",
+    "Warrandyte CC was established in 1855.",
+    "Warrandyte CC website: https://www.warrandytecc.com",
+    "Warrandyte CC email: wdt@rdca.com",
+    "Warrandyte CC phone: 9879 9342"
+   ]
+  },
+  {
+   "key": "warranwood",
+   "name": "Warranwood CC",
+   "path": "club?club=warranwood",
+   "lines": [
+    "Warranwood CC home ground: Quambee Reserve, North Ringwood.",
+    "Warranwood CC plays in Division 1.",
+    "Warranwood CC was established in 1948/49.",
+    "Warranwood CC website: http://www.warranwoodsharks.com.au",
+    "Warranwood CC email: wwd@rdca.com"
+   ]
+  },
+  {
+   "key": "wonga park",
+   "name": "Wonga Park CC",
+   "path": "club?club=wongapark",
+   "lines": [
+    "Wonga Park CC home ground: Wonga Park Reserve.",
+    "Wonga Park CC plays in Premier Division.",
+    "Wonga Park CC was established in 1910/11.",
+    "Wonga Park CC website: http://wongaparkcc.com",
+    "Wonga Park CC email: wop@rdca.com",
+    "Wonga Park CC phone: 9722 1432"
+   ]
+  },
+  {
+   "key": "yarra glen",
+   "name": "Yarra Glen CC",
+   "path": "club?club=yarraglen",
+   "lines": [
+    "Yarra Glen CC: home ground not listed on the website.",
+    "Yarra Glen CC plays in Division 5."
+   ]
+  },
+  {
+   "key": "yarra junction",
+   "name": "Yarra Junction CC",
+   "path": "club?club=yarrajunction",
+   "lines": [
+    "Yarra Junction CC home ground: 1 Park Road, Yarra Junction VIC 3797, Yarra Juncrion.",
+    "Yarra Junction CC plays in Division 4."
+   ]
+  },
+  {
+   "key": "glen waverley",
+   "name": "Glen Waverley Junior Cricket Club",
+   "path": "club?club=glenwaverley",
+   "lines": [
+    "Glen Waverley Junior Cricket Club home ground: Brentwood Reserve, 11-31 Maylands Crescent, Glen Waverley VIC 3150.",
+    "Glen Waverley Junior Cricket Club plays in Juniors.",
+    "Glen Waverley Junior Cricket Club was established in 1960.",
+    "Glen Waverley Junior Cricket Club website: https://www.glenwaverleycc.com",
+    "Glen Waverley Junior Cricket Club email: secretarygwcc@gmail.com"
+   ]
+  }
+ ]
+}

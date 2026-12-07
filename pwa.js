@@ -277,3 +277,11 @@
   }
   setTimeout(function () { if (document.body) build(); else document.addEventListener("DOMContentLoaded", build); }, 650);
 })();
+
+/* Website chat ("Ask RDCA"): answers from this site and data/playhq.json via /api/chat. See chat/widget.js. */
+(function () {
+  if (window.RDCA_CHAT_OFF || document.querySelector('script[data-rdca-chat]')) return;
+  var s = document.createElement("script");
+  s.src = "/chat/widget.js"; s.defer = true; s.setAttribute("data-rdca-chat", "");
+  (document.body || document.head).appendChild(s);
+})();
