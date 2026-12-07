@@ -113,8 +113,7 @@
       fetch(ENDPOINT).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
         meta = d || {};
         if (d && d.fixtures && d.fixtures.as_of) {
-          var when = new Date(d.fixtures.as_of + 'T00:00:00Z').toLocaleDateString('en-AU', { day: 'numeric', month: 'long', timeZone: 'UTC' });
-          greet.textContent = GREETING + ' Fixtures and ladders are from PlayHQ, last updated ' + when + '.';
+          greet.textContent = GREETING + ' Fixtures, results and ladders come from PlayHQ.';
           if (!asked) setSuggestions(SUGGEST);
         } else if (!asked) setSuggestions(SUGGEST_SITE_ONLY);
       }).catch(function () { if (!asked) setSuggestions(SUGGEST_SITE_ONLY); });

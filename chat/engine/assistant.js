@@ -77,8 +77,9 @@ export function answer(question, kb, data = null, opts = {}) {
     const fixturesLinks = [...(kb.links?.fixtures ? [{ label: 'Fixtures & ladders', path: kb.links.fixtures }] : []), ...(kb.links?.playhq ? [{ label: 'PlayHQ', url: kb.links.playhq }] : [])];
     if (!data?.games?.length) return reply('handover', 'I can\'t see the fixtures right now, so I won\'t guess.', [{ title: null, lines: [`The best person to ask is ${kb.email}.`] }], fixturesLinks, kb.email);
     const r = selectAssoc(q, data, { now });
-    const stale = data.as_of && now - Date.parse(data.as_of + 'T00:00:00Z') > 3 * 86_400_000;
-    const asOf = `From PlayHQ, last updated ${fmtDate(data.as_of)}.${stale ? ' Results and changes since then aren\'t included.' : ''}`;
+    // The season's fixtures are set once and rarely change, so an upcoming-games answer carries no date (a "last updated"
+    // date there reads as if the draw itself might be out of date). Ladders and results move every round, so those are dated.
+    const asOf = r?.kind === 'ladder' ? `Ladder from PlayHQ as at ${fmtDate(data.as_of)}.` : r?.results ? `Results from PlayHQ up to ${fmtDate(data.as_of)}.` : 'From the PlayHQ fixtures.';
     if (r?.kind === 'ambiguous') return reply('clarify', 'Which club do you mean?', [], [], kb.email, { options: r.options.map((name) => ({ label: name, question: `${q} (${name})` })) });
     if (r?.kind === 'need-team') return reply('clarify', 'Which club, team or grade? For example "Montrose 1st XI next game", "A Grade ladder" or "U14 div 2 round 3".'.replace(/Montrose/, data.clubs[0]?.name || 'Montrose'), [], fixturesLinks, kb.email);
     if (r?.kind === 'not-found') return reply('handover', `I can't find that ${r.what} in this season's fixtures (${data.season || 'current season'}).`, [{ title: null, lines: [`The best person to ask is ${kb.email}.`] }], fixturesLinks, kb.email);

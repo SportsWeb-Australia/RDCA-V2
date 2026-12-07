@@ -28,17 +28,27 @@ t(`"who are ${clubName} 1st xi playing in round 5" -> exactly that game`, () => 
   assert.ok(g, 'no round 5 game for the chosen team: test would be vacuous');
   const r = ask(`who are ${clubName} 1st xi playing in round 5`);
   assert.equal(r.kind, 'answer'); assert.deepEqual(r.lines, [teamLine(g, senior1.name, data.tz, NOW)]);
-  assert.match(r.text, /last updated/);
+  // an upcoming game carries no "last updated" date (the draw is set for the season); a played one is dated
+  if (g.status === 'final' || Date.parse(g.start) < NOW - 12 * 3600_000) assert.match(r.text, /^Results from PlayHQ up to \d/);
+  else assert.equal(r.text, 'From the PlayHQ fixtures.');
+  assert.doesNotMatch(r.text, /last updated/);
 });
 t('next game is the first unplayed game after now', () => {
   const r = ask(`${clubName} 1st xi next game`);
   const g = data.games.filter((x) => x.grade === senior1.grade && (x.home === senior1.name || x.away === senior1.name) && x.status !== 'final' && Date.parse(x.start) >= NOW - 6 * 3600_000).sort((a, b) => Date.parse(a.start) - Date.parse(b.start))[0];
   assert.deepEqual(r.lines, [teamLine(g, senior1.name, data.tz, NOW)]);
+  assert.ok(g, 'no upcoming game: the undated-wording check would be vacuous');
+  assert.equal(r.text, 'From the PlayHQ fixtures.');
+});
+t('a results question is dated, a fixtures question is not', () => {
+  assert.match(ask(`${clubName} 1st xi last result`).text, /^Results from PlayHQ up to \d/);
+  assert.equal(ask(`${clubName} 1st xi next game`).text, 'From the PlayHQ fixtures.');
 });
 t('a grade ladder is that grade\'s ladder, row for row', () => {
   const g = data.grades.find((x) => x.letter === 'a' && !x.gender);
   const r = ask('A grade ladder');
   assert.deepEqual(r.lines, data.ladders[g.key].slice(0, 12).map(ladderLine));
+  assert.match(r.text, /^Ladder from PlayHQ as at \d{1,2} \w+ \d{4}\./);
 });
 t('women\'s grades are only used when asked for', () => {
   assert.ok(ask('A grade ladder').groups.every((g) => !/women/i.test(g.title)));

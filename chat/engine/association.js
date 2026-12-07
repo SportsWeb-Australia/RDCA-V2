@@ -197,7 +197,8 @@ function weekendWindow(now, tz) {
 
 /**
  * @returns null if not a fixtures/ladder question or no data; else
- *   { kind: 'games'|'ladder'|'ambiguous'|'need-team'|'not-found'|'none', groups: [{ title, lines }], ask, more }
+ *   { kind: 'games'|'ladder'|'ambiguous'|'need-team'|'not-found'|'none', groups: [{ title, lines }], ask, more, results }
+ *   results: true when a games answer includes a played (or overdue) game, so the reply can date it
  */
 export function selectAssoc(question, data, { now = Date.now(), maxLines = 16 } = {}) {
   if (!data?.games?.length || !isAssocQuestion(question)) return null;
@@ -246,7 +247,8 @@ export function selectAssoc(question, data, { now = Date.now(), maxLines = 16 } 
     return gs;
   };
   const groups = [];
-  let total = 0, more = 0;
+  let total = 0, more = 0, results = false;
+  const played = (gs) => { if (gs.some((g) => g.status === 'final' || overdue(g, now))) results = true; };
   if (byClub) {
     for (const t of teams) {
       let gs = data.games.filter((g) => g.grade === t.grade && (g.home === t.name || g.away === t.name)).sort(order);
@@ -254,6 +256,7 @@ export function selectAssoc(question, data, { now = Date.now(), maxLines = 16 } 
       gs = filter(gs);
       if (!gs.length) continue;
       const take = gs.slice(0, Math.max(0, maxLines - total)); more += gs.length - take.length; total += take.length;
+      played(take);
       if (take.length) groups.push({ title: `${t.name} · ${gradeOf.get(t.grade).label}`, lines: take.map((g) => teamLine(g, t.name, tz, now)) });
       else more += 1;
     }
@@ -270,8 +273,9 @@ export function selectAssoc(question, data, { now = Date.now(), maxLines = 16 } 
       } else gs = filter(gs);
       if (!gs.length) continue;
       const take = gs.slice(0, Math.max(0, maxLines - total)); more += gs.length - take.length; total += take.length;
+      played(take);
       if (take.length) groups.push({ title: gr.label, lines: take.map((g) => gradeLine(g, tz, now)) });
     }
   }
-  return { kind: groups.length ? 'games' : 'none', ask, groups, more };
+  return { kind: groups.length ? 'games' : 'none', ask, groups, more, results };
 }
