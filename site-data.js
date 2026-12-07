@@ -829,7 +829,7 @@ window.RDCA_DATA = {
     },
     {
       "key": "bayswater",
-      "name": "Bayswater CC",
+      "name": "Bayswater Park CC",
       "grade": "Division 4",
       "logo": "/logos/bayswater.webp",
       "logoT20": "/logos/t20/bayswater.webp",
@@ -1129,22 +1129,22 @@ window.RDCA_DATA = {
       ],
       "real": true,
       "site": "https://www.kilsythcricketclub.com.au/",
-      "phone": "9728 8773",
-      "postal": "PO Box 306 Kilsyth 3137",
+      "phone": "0411 260 609",
+      "postal": "123B Liverpool Road, Kilsyth 3137",
       "melways": "51 H8",
       "seniors": {
-        "name": "Lesley Watson",
-        "phone": "0419 869 005"
+        "name": "Dylan Smith",
+        "phone": "0419 966 944"
       },
       "juniors": {
-        "name": "Mark Watson",
-        "phone": "0417 346 180"
+        "name": "Ben Nicoll",
+        "phone": "0488 992 195"
       },
       "code": "KIL",
       "established": "1922/23",
       "ground": "Pinks Reserve",
       "suburb": "Kilsyth",
-      "email": "kil@rdca.com",
+      "email": "info@kilsythcricketclub.com.au",
       "dbId": "15",
       "mapQuery": "Pinks Reserve, Kilsyth, Victoria, Australia"
     },
@@ -1564,7 +1564,6 @@ window.RDCA_DATA = {
       "site": "http://www.wsccdevils.com.au",
       "noClubPhone": true,
       "postal": "29-39 Tyner Road, Wantirna South 3152",
-      "melways": "63 K12 W",
       "contacts": [
         { "role": "President", "name": "Andrew Jorgensen", "phone": "0402 289 660" },
         { "role": "Secretary", "name": "Tony Gawne", "phone": "0418 885 993" },
@@ -1573,7 +1572,8 @@ window.RDCA_DATA = {
         { "role": "PlayHQ Contact", "name": "Rodney Morrissey", "phone": "0409 183 875" }
       ],
       "code": "WSO",
-      "established": "1977/78",
+      "established": "1950",
+      "rdcaSince": "1977/78",
       "ground": "Walker Reserve",
       "suburb": "Wantirna South",
       "email": "wantirnasouthcricketclub@gmail.com",
