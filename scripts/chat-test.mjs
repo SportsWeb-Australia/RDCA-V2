@@ -7,7 +7,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { answer } from '../chat/engine/assistant.js';
 import { fenceLines, teamLine, gradeLine, ladderLine, spoken } from '../chat/engine/association.js';
-import { handle, dataset } from '../chat/handler.js';
+import { handle, dataset, _heldIps } from '../chat/handler.js';
 
 const root = new URL('..', import.meta.url);
 const kb = JSON.parse(readFileSync(new URL('chat/knowledge.json', root), 'utf8'));
@@ -177,6 +177,13 @@ t('handler: same-origin POST only, length limits, GET reports fixtures date', ()
   assert.equal(handle({ ...base, method: 'POST', origin: 'https://rdca.com', raw: JSON.stringify({ question: 'x'.repeat(401) }) }).status, 400);
   assert.equal(handle({ ...base, method: 'POST', origin: 'https://rdca.com', raw: 'not json' }).status, 400);
   assert.equal(handle({ ...base, method: 'GET' }).body.fixtures.as_of, snapshot.generatedAt.slice(0, 10));
+  // the privacy policy says IP addresses are held briefly in memory: they must actually be dropped
+  const post = (ip, now) => handle({ ...base, now, ip, method: 'POST', origin: 'https://rdca.com', raw: JSON.stringify({ question: 'A grade ladder' }) });
+  const T = NOW + 10 * 60_000;
+  post('203.0.113.1', T); post('203.0.113.2', T);
+  assert.ok(_heldIps() >= 2, 'IPs were never recorded: the drop check would be vacuous');
+  post('203.0.113.3', T + 61_000);
+  assert.equal(_heldIps(), 1, 'IPs older than a minute are still held');
 });
 const { default: vercel } = await import('../api/chat.js');
 await new Promise((ok) => {
