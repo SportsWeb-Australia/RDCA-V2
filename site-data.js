@@ -1564,7 +1564,6 @@ window.RDCA_DATA = {
       "site": "http://www.wsccdevils.com.au",
       "noClubPhone": true,
       "postal": "29-39 Tyner Road, Wantirna South 3152",
-      "melways": "63 K12 W",
       "contacts": [
         { "role": "President", "name": "Andrew Jorgensen", "phone": "0402 289 660" },
         { "role": "Secretary", "name": "Tony Gawne", "phone": "0418 885 993" },
@@ -1573,7 +1572,8 @@ window.RDCA_DATA = {
         { "role": "PlayHQ Contact", "name": "Rodney Morrissey", "phone": "0409 183 875" }
       ],
       "code": "WSO",
-      "established": "1977/78",
+      "established": "1950",
+      "rdcaSince": "1977/78",
       "ground": "Walker Reserve",
       "suburb": "Wantirna South",
       "email": "wantirnasouthcricketclub@gmail.com",
