@@ -102,6 +102,19 @@ const PENDING = 12 * 3600_000;
 const overdue = (g, now) => g.status !== 'final' && g.start && Date.parse(g.start) < now - PENDING;
 const dayOnly = (iso, tz) => new Date(iso).toLocaleDateString('en-AU', { timeZone: tz, weekday: 'short', day: 'numeric', month: 'short' });
 
+/** Spoken (or voice-typed) forms into the written ones the parser knows: "premier one point one round eight" ->
+ *  "premier 1.1 round 8", "1st 11" -> "1st xi". Only number words next to a fixtures word are changed, so site
+ *  questions ("first aid", "one day") are left alone. */
+const NUMW = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12,
+  thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20 };
+const numOf = (w) => (/^\d+$/.test(w) ? w : NUMW[w.toLowerCase()] != null ? String(NUMW[w.toLowerCase()]) : null);
+export function spoken(q) {
+  return String(q || '')
+    .replace(/\b([a-z]+|\d+)\s+point\s+([a-z]+|\d+)\b/gi, (m, a, b) => (numOf(a) && numOf(b) ? `${numOf(a)}.${numOf(b)}` : m))
+    .replace(/\b(round|rd|division|div|under|u|grade|premier)\s+([a-z]+)\b/gi, (m, w, n) => (NUMW[n.toLowerCase()] != null ? `${w} ${NUMW[n.toLowerCase()]}` : m))
+    .replace(/\b(\d+(?:st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\s+(?:11|eleven)\b/gi, '$1 xi');
+}
+
 /** A game as seen by one team ("v Montrose 1XI (home)"). */
 export function teamLine(g, teamName, tz, now = Date.now()) {
   const home = g.home === teamName, opp = home ? g.away : g.home, side = home ? 'home' : 'away';

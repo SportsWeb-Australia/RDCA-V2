@@ -5,7 +5,7 @@
 //
 // kb = { name, short, email, generated, links: { fixtures, contact, privacy }, chunks: [{ id, title, path, keywords, lines }],
 //        clubs: [{ key, name, path, lines }] }      // clubs[].key must equal the association dataset's club keys
-import { selectAssoc, fenceLines, isAssocQuestion } from './association.js';
+import { selectAssoc, fenceLines, isAssocQuestion, spoken } from './association.js';
 
 const STOP = new Set(('a an the is are am was were be been do does did i we you our your my me to for of in on at and or what whats when where how who whom ' +
   'which can could would will it its this that there any about with from by as please hi hello hey thanks thank tell know get got have has had if so ' +
@@ -73,14 +73,15 @@ export function answer(question, kb, data = null, opts = {}) {
   }
 
   // ---- fixtures, results, ladders
-  if (isAssocQuestion(q)) {
+  const sq = spoken(q);   // "premier one point one round eight" -> "premier 1.1 round 8" (voice input, mostly)
+  if (isAssocQuestion(sq)) {
     const fixturesLinks = [...(kb.links?.fixtures ? [{ label: 'Fixtures & ladders', path: kb.links.fixtures }] : []), ...(kb.links?.playhq ? [{ label: 'PlayHQ', url: kb.links.playhq }] : [])];
     if (!data?.games?.length) return reply('handover', 'I can\'t see the fixtures right now, so I won\'t guess.', [{ title: null, lines: [`The best person to ask is ${kb.email}.`] }], fixturesLinks, kb.email);
-    const r = selectAssoc(q, data, { now });
+    const r = selectAssoc(sq, data, { now });
     // The season's fixtures are set once and rarely change, so an upcoming-games answer carries no date (a "last updated"
     // date there reads as if the draw itself might be out of date). Ladders and results move every round, so those are dated.
     const asOf = r?.kind === 'ladder' ? `Ladder from PlayHQ as at ${fmtDate(data.as_of)}.` : r?.results ? `Results from PlayHQ up to ${fmtDate(data.as_of)}.` : 'From the PlayHQ fixtures.';
-    if (r?.kind === 'ambiguous') return reply('clarify', 'Which club do you mean?', [], [], kb.email, { options: r.options.map((name) => ({ label: name, question: `${q} (${name})` })) });
+    if (r?.kind === 'ambiguous') return reply('clarify', 'Which club do you mean?', [], [], kb.email, { options: r.options.map((name) => ({ label: name, question: `${sq} (${name})` })) });
     if (r?.kind === 'need-team') return reply('clarify', 'Which club, team or grade? For example "Montrose 1st XI next game", "A Grade ladder" or "U14 div 2 round 3".'.replace(/Montrose/, data.clubs[0]?.name || 'Montrose'), [], fixturesLinks, kb.email);
     if (r?.kind === 'not-found') return reply('handover', `I can't find that ${r.what} in this season's fixtures (${data.season || 'current season'}).`, [{ title: null, lines: [`The best person to ask is ${kb.email}.`] }], fixturesLinks, kb.email);
     if (r && (r.kind === 'games' || r.kind === 'ladder')) {

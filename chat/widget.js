@@ -54,6 +54,12 @@
     'input{flex:1;min-width:0;border:0;outline:0;font:16px/1.3 inherit;padding:8px 0;background:transparent;color:#14181c}',
     'form button{width:40px;height:40px;border-radius:50%;border:0;background:#cc2222;color:#fff;font-size:18px;cursor:pointer}',
     'form button:disabled{background:#e3e6eb;color:#9aa3b2;cursor:default}',
+    'form .mic{background:transparent;color:#0d1f3c;display:flex;align-items:center;justify-content:center}',
+    'form .mic:hover{background:#f0f2f5}',
+    'form .mic svg{width:21px;height:21px}',
+    'form .mic[aria-pressed="true"]{background:#cc2222;color:#fff;animation:pulse 1.4s ease-out infinite}',
+    '@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(204,34,34,.5)}100%{box-shadow:0 0 0 12px rgba(204,34,34,0)}}',
+    '@media (prefers-reduced-motion:reduce){form .mic[aria-pressed="true"]{animation:none}}',
     ':focus-visible{outline:2px solid #1a73e8;outline-offset:2px}',
     '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}',
     '[hidden]{display:none!important}',
@@ -93,6 +99,20 @@
   var input = el('input', { id: 'q', maxlength: '400', placeholder: 'Ask a question', autocomplete: 'off' });
   var send = el('button', { type: 'submit', 'aria-label': 'Send', text: '↑', disabled: '' });
   var form = el('form', {}, [el('label', { for: 'q', class: 'sr', text: 'Your question' }), input, send]);
+  // Voice: the browser's own speech recognition (Chrome, Edge, Safari). The button only appears where it exists.
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var mic = null;
+  if (SR) {
+    mic = el('button', { type: 'button', class: 'mic', 'aria-label': 'Ask by voice', 'aria-pressed': 'false', title: 'Ask by voice' });
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('fill', 'none'); svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '2'); svg.setAttribute('stroke-linecap', 'round'); svg.setAttribute('aria-hidden', 'true');
+    ['M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0z', 'M5 10a7 7 0 0 0 14 0', 'M12 17v4', 'M8 21h8'].forEach(function (d) {
+      var path = document.createElementNS('http://www.w3.org/2000/svg', 'path'); path.setAttribute('d', d); svg.appendChild(path);
+    });
+    mic.appendChild(svg);
+    form.insertBefore(mic, send);
+  }
   var note = el('p', { class: 'note' }, [document.createTextNode("Automated answers from the RDCA website and PlayHQ. Don't type personal details. "), linkEl('Privacy', '/privacy-policy')]);
   panel.append(el('header', { class: 'head' }, [el('img', { src: '/rdca-logo.png', alt: '' }), el('div', { class: 'title' }, [el('strong', { text: NAME }), el('span', { text: 'Answers from the RDCA website' })]), closeBtn]), log, suggest, note, form);
   root.append(bubble, panel);
@@ -119,7 +139,7 @@
       }).catch(function () { if (!asked) setSuggestions(SUGGEST_SITE_ONLY); });
     }
   }
-  function close() { panel.hidden = true; bubble.hidden = false; bubble.focus(); }
+  function close() { stopListening(); panel.hidden = true; bubble.hidden = false; bubble.focus(); }
   bubble.addEventListener('click', open);
   closeBtn.addEventListener('click', close);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) close(); });
@@ -147,6 +167,48 @@
     if (links.childNodes.length) m.appendChild(links);
     return m;
   }
+
+  // ---- voice input. Speech becomes text in the browser; only that text is sent to /api/chat, like a typed question.
+  var rec = null, listening = false, toldVoice = false;
+  function botSay(text) { log.appendChild(el('div', { class: 'msg bot', text: text })); log.scrollTop = log.scrollHeight; }
+  function setListening(on) {
+    listening = on;
+    if (!mic) return;
+    mic.setAttribute('aria-pressed', on ? 'true' : 'false');
+    mic.setAttribute('aria-label', on ? 'Stop listening' : 'Ask by voice'); mic.title = on ? 'Stop listening' : 'Ask by voice';
+    input.placeholder = on ? 'Listening…' : 'Ask a question';
+  }
+  function stopListening() { if (rec && listening) { try { rec.abort(); } catch (e) {} } setListening(false); }
+  function startListening() {
+    if (busy) return;
+    if (!toldVoice) {
+      toldVoice = true;
+      botSay("Listening. Your browser turns your voice into text, and may send the audio to its maker (such as Google in Chrome or Apple in Safari) to do that. RDCA only receives the text.");
+    }
+    rec = new SR();
+    rec.lang = 'en-AU'; rec.interimResults = true; rec.maxAlternatives = 1; rec.continuous = false;
+    var finalText = '';
+    rec.onresult = function (e) {
+      var interim = '';
+      for (var i = e.resultIndex; i < e.results.length; i++) {
+        if (e.results[i].isFinal) finalText += e.results[i][0].transcript; else interim += e.results[i][0].transcript;
+      }
+      input.value = (finalText + interim).trim(); send.disabled = !input.value.trim() || busy;
+    };
+    rec.onerror = function (e) {
+      setListening(false);
+      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') botSay("I can't use the microphone because access was blocked. You can type your question instead.");
+      else if (e.error === 'no-speech') botSay("I didn't catch that. Tap the microphone and try again, or type your question.");
+      else if (e.error !== 'aborted') botSay('Voice isn\'t working right now. Please type your question.');
+    };
+    rec.onend = function () {
+      var said = finalText.trim();
+      setListening(false);
+      if (said) ask(said);
+    };
+    try { rec.start(); setListening(true); } catch (e) { setListening(false); }
+  }
+  if (mic) mic.addEventListener('click', function () { if (listening) { try { rec.stop(); } catch (e) {} } else startListening(); });
 
   function ask(question, shown) {
     var q = String(question || '').trim();

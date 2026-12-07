@@ -6,7 +6,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { answer } from '../chat/engine/assistant.js';
-import { fenceLines, teamLine, gradeLine, ladderLine } from '../chat/engine/association.js';
+import { fenceLines, teamLine, gradeLine, ladderLine, spoken } from '../chat/engine/association.js';
 import { handle, dataset } from '../chat/handler.js';
 
 const root = new URL('..', import.meta.url);
@@ -43,6 +43,22 @@ t('next game is the first unplayed game after now', () => {
 t('a results question is dated, a fixtures question is not', () => {
   assert.match(ask(`${clubName} 1st xi last result`).text, /^Results from PlayHQ up to \d/);
   assert.equal(ask(`${clubName} 1st xi next game`).text, 'From the PlayHQ fixtures.');
+});
+t('spoken forms give the same answer as the written ones (voice input)', () => {
+  const pairs = [
+    [`who is ${clubName} 1st 11 playing next`, `who is ${clubName} 1st xi playing next`],
+    [`${clubName} first eleven next game`, `${clubName} 1st xi next game`],
+    ['show me premier one point one round eight', 'show me premier 1.1 round 8'],
+    ['under fourteen division two games this weekend', 'u14 div 2 games this weekend'],
+  ];
+  for (const [said, typed] of pairs) {
+    const a = ask(said), b = ask(typed);
+    assert.equal(b.kind, 'answer', `typed form "${typed}" must answer, or the comparison is vacuous`);
+    assert.ok(b.lines.length, `typed form "${typed}" has no lines`);
+    assert.deepEqual(a.lines, b.lines, said);
+  }
+  // number words away from a fixtures word are left alone
+  assert.equal(spoken('do you have a first aid kit for one day games'), 'do you have a first aid kit for one day games');
 });
 t('a grade ladder is that grade\'s ladder, row for row', () => {
   const g = data.grades.find((x) => x.letter === 'a' && !x.gender);
