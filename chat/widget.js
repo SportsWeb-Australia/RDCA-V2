@@ -6,6 +6,9 @@
   if (window.RDCA_CHAT_OFF || document.getElementById('rdca-chat-host')) return;
   var ENDPOINT = '/api/chat';
   var NAME = 'Ask RDCA';
+  // "How to use" guide on the SportsWeb site, shared by every club's chat. Planned: https://sportsweb.com.au/resources/chat-assistant
+  // Leave empty until that page is live, so no one gets a dead link.
+  var HELP_URL = '';
   var GREETING = "Hi! I'm the RDCA website assistant. Ask me about fixtures, ladders, clubs and grounds, registering, umpiring, events and documents. If I can't answer, I'll point you to the right person.";
   var SUGGEST = ['Who is Croydon Ranges 1st XI playing next?', 'A Grade ladder', 'Where does Montrose play?', 'How do I become an umpire?'];
   var SUGGEST_SITE_ONLY = ['Where does Montrose play?', 'How do I become an umpire?', 'When is the awards night?', 'How do I register to play?'];
@@ -113,7 +116,8 @@
     mic.appendChild(svg);
     form.insertBefore(mic, send);
   }
-  var note = el('p', { class: 'note' }, [document.createTextNode("Automated answers from the RDCA website and PlayHQ. Don't type personal details. "), linkEl('Privacy', '/privacy-policy')]);
+  var note = el('p', { class: 'note' }, [document.createTextNode("Automated answers from the RDCA website and PlayHQ. Don't type personal details. "), linkEl('Privacy', '/privacy-policy'),
+    /^https:\/\//.test(HELP_URL) ? document.createTextNode(' · ') : null, /^https:\/\//.test(HELP_URL) ? linkEl('How to use', HELP_URL) : null]);
   panel.append(el('header', { class: 'head' }, [el('img', { src: '/rdca-logo.png', alt: '' }), el('div', { class: 'title' }, [el('strong', { text: NAME }), el('span', { text: 'Answers from the RDCA website' })]), closeBtn]), log, suggest, note, form);
   root.append(bubble, panel);
 
