@@ -2835,6 +2835,15 @@ window.RDCA_DATA = {
       "type": "pdf",
       "icon": "ti-file-text",
       "real": true
+    },
+    {
+      "title": "Hall of Fame Policy",
+      "cat": "Policies",
+      "sec": "general",
+      "url": "/docs/RDCA-Hall-of-Fame-Policy-2026.pdf",
+      "type": "pdf",
+      "icon": "ti-award",
+      "real": true
     }
   ],
   "committees": {
