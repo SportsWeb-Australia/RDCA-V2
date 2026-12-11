@@ -238,7 +238,7 @@
     fetch(ENDPOINT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question: q.slice(0, 400) }) })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (r) { typing.replaceWith(render(r)); })
-      .catch(function () { typing.replaceWith(el('div', { class: 'msg bot', text: "Sorry, I can't answer right now. Please email admin@rdca.com, or try again in a minute." })); })
+      .catch(function () { typing.replaceWith(el('div', { class: 'msg bot', text: "Sorry, I can't answer right now. Please email jmackinnon@cricketvictoria.com.au, or try again in a minute." })); })
       .then(function () { busy = false; send.disabled = !input.value.trim(); log.scrollTop = log.scrollHeight; });
   }
 })();

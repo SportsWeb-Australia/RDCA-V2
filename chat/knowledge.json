@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-11",
  "name": "Ringwood & District Cricket Association",
  "short": "RDCA",
- "email": "admin@rdca.com",
+ "email": "jmackinnon@cricketvictoria.com.au",
  "links": {
   "fixtures": "competition",
   "contact": "contact",
@@ -624,7 +624,7 @@
    "path": "contact",
    "keywords": "contact email enquiries get in touch admin",
    "lines": [
-    "Email the RDCA: admin@rdca.com"
+    "Email the RDCA: jmackinnon@cricketvictoria.com.au"
    ]
   },
   {
@@ -633,7 +633,7 @@
    "path": "clubs",
    "keywords": "clubs list member clubs how many",
    "lines": [
-    "The RDCA has 37 clubs: Ainslie Park CC, Bayswater CC, Boronia CC, Chirnside Park CC, Coldstream CC, Croydon North CC, Croydon Ranges CC, East Ringwood CC, Eastfield CC, Healesville CC, Heatherdale CC, Heathwood CC, Hoddles Creek CC, Kilsyth CC, Lilydale CC, Lusatia Park CC, Montrose CC, Mooroolbark CC, Mt Evelyn CC, North Ringwood CC, Norwood CC, Powelltown CC, Seville CC, South Croydon CC, South Warrandyte CC, St Andrews CC, Templeton CC, Vermont CC, Wandin CC, Wantirna CC, Wantirna South CC, Warrandyte CC, Warranwood CC, Wonga Park CC, Yarra Glen CC, Yarra Junction CC, Glen Waverley Junior Cricket Club."
+    "The RDCA has 37 clubs: Ainslie Park CC, Bayswater Park CC, Boronia CC, Chirnside Park CC, Coldstream CC, Croydon North CC, Croydon Ranges CC, East Ringwood CC, Eastfield CC, Healesville CC, Heatherdale CC, Heathwood CC, Hoddles Creek CC, Kilsyth CC, Lilydale CC, Lusatia Park CC, Montrose CC, Mooroolbark CC, Mt Evelyn CC, North Ringwood CC, Norwood CC, Powelltown CC, Seville CC, South Croydon CC, South Warrandyte CC, St Andrews CC, Templeton CC, Vermont CC, Wandin CC, Wantirna CC, Wantirna South CC, Warrandyte CC, Warranwood CC, Wonga Park CC, Yarra Glen CC, Yarra Junction CC, Glen Waverley Junior Cricket Club."
    ]
   }
  ],
@@ -652,16 +652,16 @@
    ]
   },
   {
-   "key": "bayswater",
-   "name": "Bayswater CC",
+   "key": "bayswater park",
+   "name": "Bayswater Park CC",
    "path": "club?club=bayswater",
    "lines": [
-    "Bayswater CC home ground: Guy Turner Reserve, Bayswater.",
-    "Bayswater CC plays in Division 4.",
-    "Bayswater CC was established in 1968/69.",
-    "Bayswater CC website: http://byp.rdca.com",
-    "Bayswater CC email: byp@rdca.com",
-    "Bayswater CC phone: 9720 7298"
+    "Bayswater Park CC home ground: Guy Turner Reserve, Bayswater.",
+    "Bayswater Park CC plays in Division 4.",
+    "Bayswater Park CC was established in 1968/69.",
+    "Bayswater Park CC website: http://byp.rdca.com",
+    "Bayswater Park CC email: byp@rdca.com",
+    "Bayswater Park CC phone: 9720 7298"
    ]
   },
   {

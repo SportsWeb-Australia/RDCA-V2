@@ -128,6 +128,17 @@ t('unknown topics hand over to the association email', () => {
   const r = ask('qwertyuiop zxcvbnm');
   assert.equal(r.kind, 'handover'); assert.equal(r.email, kb.email);
 });
+t('the chat uses the contact page\'s "Email the association" address, everywhere', () => {
+  const contact = readFileSync(new URL('contact.html', root), 'utf8');
+  const labelled = (contact.match(/mailto:([\w.+-]+@[\w.-]+)"(?:(?!<\/a>).)*Email the association/s) || [])[1];
+  assert.ok(labelled, 'contact.html has no mailto labelled "Email the association"');
+  assert.equal(kb.email, labelled);
+  const widget = readFileSync(new URL('chat/widget.js', root), 'utf8');
+  const shown = [...widget.matchAll(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g)].map((m) => m[0]);
+  assert.ok(shown.length > 0, 'widget shows no email at all');
+  for (const e of shown) assert.equal(e, kb.email, `widget shows ${e}`);
+  assert.equal(ask('I want to make a complaint').email, kb.email);
+});
 t('welfare goes to the fixed path with 000', () => {
   for (const q of ['my son was bullied at training', 'I want to make a complaint', 'concussion what do I do']) {
     const r = ask(q); assert.equal(r.kind, 'welfare', q); assert.ok(r.lines.some((l) => /000/.test(l)));

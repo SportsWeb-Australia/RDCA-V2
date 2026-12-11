@@ -16,10 +16,11 @@ const strip = (h) => String(h || '').replace(/<br\s*\/?>/gi, '; ').replace(/<[^>
 const sentences = (h, n = 4) => strip(h).split(/(?<=[.!?])\s+(?=[A-Z])/).filter((s) => s.length > 20).slice(0, n);
 const abs = (u) => (/^https?:/.test(u) ? u : u ? `https://rdca.com${u.startsWith('/') ? '' : '/'}${u}` : null);
 
-// The association's public email, read from the contact page (not typed here).
+// The association's public email, read from the contact page (not typed here): the mailto the page
+// labels "Email the association". (admin@rdca.com on that page is labelled for advertising/sponsors.)
 const contactHtml = readFileSync(new URL('contact.html', root), 'utf8');
-const email = (contactHtml.match(/mailto:([\w.+-]+@rdca\.com)/) || [])[1];
-if (!email) fail('No @rdca.com mailto on contact.html');
+const email = (contactHtml.match(/mailto:([\w.+-]+@[\w.-]+)"(?:(?!<\/a>).)*Email the association/s) || [])[1];
+if (!email) fail('No mailto labelled "Email the association" on contact.html');
 
 const chunks = [];
 // People stay out of the public chat: a sentence with a mobile number or a named official/player is dropped
