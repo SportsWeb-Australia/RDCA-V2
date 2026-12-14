@@ -106,7 +106,7 @@
         '<div class="crumb"><a href="/">Home</a> <i class="ti ti-chevron-right"></i> '+
           '<a href="/clubs">Clubs</a> <i class="ti ti-chevron-right"></i> ' + esc(c.name) + '</div>'+
         '<h1>' + esc(c.name) + '</h1>'+
-        '<span class="club-div-pill"><i class="ti ti-trophy"></i> ' + esc(c.grade) + '</span>'+
+        (c.grade ? '<span class="club-div-pill"><i class="ti ti-trophy"></i> ' + esc(c.grade) + '</span>' : '')+
       '</div>'+
     '</div>';
 
@@ -130,7 +130,7 @@
       '<div>'+
         '<div class="block-hed">Club Information</div>'+
         '<div class="panel">'+
-          fact("ti-trophy","Division", esc(c.grade)) +
+          (c.grade ? fact("ti-trophy","Division", esc(c.grade)) : "") +
           fact("ti-map-pin-2","Home Ground", esc(ground) + (c.suburb ? ", " + esc(c.suburb) + " VIC" : "") + (hasGround ? "" : " " + pmock)) +
           (c.established ? fact("ti-flag","Established", esc(c.established)) : "") +
           (c.rdcaSince ? fact("ti-trophy","Joined RDCA", esc(c.rdcaSince)) : "") +

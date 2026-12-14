@@ -1434,7 +1434,6 @@ window.RDCA_DATA = {
     {
       "key": "standrews",
       "name": "St Andrews CC",
-      "grade": "Division 3",
       "logo": "/logos/standrews.webp",
       "logoT20": "/logos/t20/standrews.webp",
       "colors": [
@@ -1448,16 +1447,15 @@ window.RDCA_DATA = {
         "phone": "0408 998 796"
       },
       "juniors": {
-        "name": "Shane Mayoh",
-        "phone": "0416 296 720"
+        "name": "Ben Moore",
+        "phone": "0410 367 322"
       },
       "code": "STA",
       "established": "1964/65",
       "ground": "J.W. Manson Reserve",
       "suburb": "Wantirna",
       "site": "https://standrewscricket.club/",
-      "phone": "9887 4174",
-      "email": "sta@rdca.com",
+      "email": "senior-president@standrewscricket.club",
       "pastNames": "Heathmont Pres (1964 - 1969) <br> St Andrews (1969 - Present)",
       "dbId": "29",
       "mapQuery": "J.W. Manson Reserve, Wantirna, Victoria, Australia"
