@@ -819,7 +819,6 @@ window.RDCA_DATA = {
       "established": "1960/61",
       "ground": "Ainslie Park",
       "suburb": "Croydon",
-      "melways": "50F3",
       "site": "http://www.ainslieparkcc.com.au",
       "phone": "9879 1882",
       "email": "apk@rdca.com",
@@ -842,7 +841,6 @@ window.RDCA_DATA = {
       "established": "1968/69",
       "ground": "Guy Turner Reserve",
       "suburb": "Bayswater",
-      "melways": "64C5",
       "site": "http://byp.rdca.com",
       "phone": "9720 7298",
       "email": "byp@rdca.com",
@@ -864,7 +862,6 @@ window.RDCA_DATA = {
       "site": "https://boroniacc.com.au/",
       "phone": "9762 7850",
       "postal": "PO Box 102 Boronia Vic 3155",
-      "melways": "64 J9",
       "seniors": {
         "name": "Leigh Blennerhassett",
         "phone": "0433 769 535"
@@ -895,7 +892,6 @@ window.RDCA_DATA = {
       "site": "http://chirnsideparkcc.vic.cricket.com.au",
       "phone": "9726 9304",
       "postal": "PO Box 317 Chirnside Park VIC 3116",
-      "melways": "37 F3",
       "seniors": {
         "name": "Brad Malbon",
         "phone": "0425 664 747"
@@ -946,7 +942,6 @@ window.RDCA_DATA = {
       "site": "https://www.playhq.com/cricket-australia/org/croydon-north-cricket-club/e72cd0c2",
       "phone": "9726 7771",
       "postal": "PO Box 6035",
-      "melways": "37 C7",
       "seniors": {
         "name": "Graeme Milton",
         "phone": "0418 388 149"
@@ -976,7 +971,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "https://www.croydonranges.com.au/",
       "postal": "PO Box 135 Croydon 3136",
-      "melways": "51 A1",
       "seniors": {
         "name": "Michael Hendley",
         "phone": "0416 444 932"
@@ -1010,7 +1004,6 @@ window.RDCA_DATA = {
       "established": "1926/27",
       "ground": "East Ringwood Reserve",
       "suburb": "East Ringwood",
-      "melways": "50A7",
       "phone": "N/A",
       "email": "ear@rdca.com",
       "pastNames": "Ringwood East (1926 - 1962) <br> Soccer (1948 - 1952) <br> Bedford (1953 - 1968) <br> Bedford - Ringwood HS (1968 - 1975) <br> East Ringwood (1962 - Present)",
@@ -1042,7 +1035,6 @@ window.RDCA_DATA = {
       "established": "1973/74",
       "ground": "Benson Oval",
       "suburb": "Croydon",
-      "melways": "50J6",
       "site": "http://esf.rdca.com",
       "email": "esf@rdca.com",
       "dbId": "10",
@@ -1094,7 +1086,6 @@ window.RDCA_DATA = {
       "site": "https://www.heathwood.cc",
       "phone": "9720 3632",
       "postal": "PO Box 2462, Ringwood North 3134",
-      "melways": "61 J1",
       "code": "HEW",
       "mapQuery": "Heathwood, Victoria, Australia"
     },
@@ -1109,7 +1100,7 @@ window.RDCA_DATA = {
         "#202c45"
       ],
       "real": true,
-      "site": "https://whoddlescreekcc",
+      "site": "https://www.hoddlescreekcricketclub.com/",
       "contacts": [
         {
           "role": "President",
@@ -1134,7 +1125,6 @@ window.RDCA_DATA = {
       "site": "https://www.kilsythcricketclub.com.au/",
       "phone": "0411 260 609",
       "postal": "123B Liverpool Road, Kilsyth 3137",
-      "melways": "51 H8",
       "seniors": {
         "name": "Dylan Smith",
         "phone": "0419 966 944"
@@ -1165,7 +1155,6 @@ window.RDCA_DATA = {
       "site": "http://www.lilydalecc.vic.cricket.com.au",
       "phone": "9735 0270",
       "postal": "PO Box 337 Lilydale 3140",
-      "melways": "38 E4",
       "seniors": {
         "name": "Jodie Goodlet",
         "phone": "0419 115 542"
@@ -1203,7 +1192,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "http://montrosecricketclub.org",
       "postal": "PO Box 190 Montrose 3765",
-      "melways": "52 D8",
       "seniors": {
         "name": "Scott O'Neil",
         "phone": "0409 183 146"
@@ -1235,7 +1223,6 @@ window.RDCA_DATA = {
       "site": "https://mooroolbarkcricketclub.com",
       "phone": "9725 0612",
       "postal": "PO Box 210 Mooroolbark 3138",
-      "melways": "51 J2",
       "seniors": {
         "name": "Bryn Griffiths",
         "phone": "0429 925 242"
@@ -1265,7 +1252,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "http://mtevelyncc.vic.cricket.com.au",
       "phone": "9736 3200",
-      "melways": "120 B3",
       "juniors": {
         "name": "Tim Heaphy",
         "phone": "0434 532 707"
@@ -1292,7 +1278,6 @@ window.RDCA_DATA = {
       "site": "http://northringwoodcc.vic.cricket.com.au",
       "phone": "9879 1855",
       "postal": "PO Box 2205 Ringwood North 3134",
-      "melways": "49 K3",
       "seniors": {
         "name": "Flavio Xantidis",
         "phone": "0481 814 889"
@@ -1323,7 +1308,6 @@ window.RDCA_DATA = {
       "site": "https://norwoodcc.org.au",
       "phone": "9879 1082",
       "postal": "PO Box 5107 Ringwood 3134",
-      "melways": "49 K5 R",
       "seniors": {
         "name": "John Kent",
         "phone": "0431 113 472"
@@ -1374,7 +1358,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "https://www.facebook.com/SevilleCricketClub1",
       "phone": "9725 7016",
-      "melways": "50 G7",
       "seniors": {
         "name": "Owen Bennett",
         "phone": "0413 150 601"
@@ -1399,7 +1382,6 @@ window.RDCA_DATA = {
         "#0f5a63"
       ],
       "real": true,
-      "melways": "50 J6",
       "ground": "Cnr Bayswater Road & Eastfield Road, Croydon South VIC 3136",
       "code": "SCR",
       "established": "1952/53",
@@ -1426,7 +1408,6 @@ window.RDCA_DATA = {
       "established": "1931/32",
       "ground": "Coleman Reserve",
       "suburb": "South Warrandyte",
-      "melways": "35J7",
       "site": "https://www.southwarrandytecc.com",
       "phone": "9879 9342",
       "email": "swt@rdca.com",
@@ -1444,7 +1425,6 @@ window.RDCA_DATA = {
         "#1a1a1a"
       ],
       "real": true,
-      "melways": "63 J3",
       "seniors": {
         "name": "Rohan Smith",
         "phone": "0408 998 796"
@@ -1477,7 +1457,6 @@ window.RDCA_DATA = {
       "site": "https://www.templetoncricketclub.com",
       "phone": "9837 5755",
       "postal": "P.O. Box 5281, Studfield 3152",
-      "melways": "63 G9",
       "ground": "",
       "seniors": {
         "name": "Stephen Mikecz",
@@ -1538,7 +1517,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "http://mycricket.cricket.com.au",
       "phone": "9887 3125",
-      "melways": "63 C8",
       "seniors": {
         "name": "Paul Hennessy",
         "phone": "0438 592 757"
@@ -1594,7 +1572,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "https://www.warrandytecc.com",
       "phone": "9879 9342",
-      "melways": "35 J7",
       "seniors": {
         "name": "Frans Brouwer",
         "phone": "0408 222 365"
@@ -1624,7 +1601,6 @@ window.RDCA_DATA = {
       "real": true,
       "site": "http://www.warranwoodsharks.com.au",
       "phone": "0488 012 206",
-      "melways": "36 A11",
       "seniors": {
         "name": "Michael Thomas",
         "phone": "0400 617 338"
@@ -1656,7 +1632,6 @@ window.RDCA_DATA = {
       "site": "http://wongaparkcc.com",
       "phone": "9722 1432",
       "postal": "PO Box 5084 Wonga Park 3115",
-      "melways": "24 G11",
       "seniors": {
         "name": "Wayne Hartley",
         "phone": "0411 403 149"
@@ -1707,7 +1682,6 @@ window.RDCA_DATA = {
       },
       "code": "YJN",
       "suburb": "Yarra Juncrion",
-      "melways": "288D7",
       "dbId": "74",
       "mapQuery": "1 Park Road, Yarra Junction VIC 3797, Yarra Juncrion, Victoria, Australia"
     }
