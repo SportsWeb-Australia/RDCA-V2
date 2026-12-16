@@ -6,7 +6,7 @@ Static, dependency-free website for the **RDCA (Ringwood & District Cricket Asso
 - **Live:** https://rdca-sportsweb-version2.vercel.app/ — Vercel project `rdca-sportsweb-version2` (`prj_h1CJmsIFg3Bsm1NVNQfu1VdEs6Gb`), team `sports-web-australia` (`team_WVI7n9g3cxLVECmGY4cEBAVF`). Auto-deploys on push to `main`.
 - An older `rdca-sportsweb` project/repo is the previous version — ignore it.
 - **Owner:** Carson (Click Sports Media, Melbourne). Prefers honest feedback, consolidated deliverables, and reviews via screenshots of the live deploy.
-- **Current service-worker cache at HEAD:** `rdca-v270` (see `sw.js`). Bump on every HTML/CSS/JS change.
+- **Current service-worker cache at HEAD:** `rdca-v271` (see `sw.js`). Bump on every HTML/CSS/JS change.
 - **Target hosting:** migrating to **Cloudflare Pages on the real `rdca.com`** (indexable at cutover). Canonicals/sitemap already point at `rdca.com`; `_redirects` + `_headers` are the Cloudflare equivalents of `vercel.json` (kept until Vercel is retired). See `docs/cloudflare-cutover-checklist.md` — **rdca.com has live email; the DNS cutover must preserve MX/SPF/DKIM/DMARC.**
 - **PlayHQ readiness:** `rdca-sw1.js` reads normalised fixtures/ladder from SportsWeb One (dark; only on localhost/`?sw1=1`). A Cloudflare Worker (holds the key) feeds `fx_fixtures`+`ladder`. See `docs/playhq-integration.md`. No scoreboard yet (Carson's design).
 
@@ -45,6 +45,7 @@ Commit and push — Vercel builds and deploys automatically. There is no compile
 - All "Register" CTAs point to `/register.html` (front-end form only — see open items).
 - A **Store** link (`https://store.rdca.com`, opens in a new tab) sits in the desktop nav, the mobile menu (as a full-width outline button) and the footer Cricket column.
 - **Team-selection cards** derive their background from each club's `colors` in `site-data.js` via `clubBg()`/`mix()` in `teamSelections` (mixes club colour into dark navy `#0b1424`, keeps white text AA-readable). Change a club's look by editing `clubs[].colors`.
+- **Per-club social links** — the club profile (`club.html`) renders a "Follow <Club>" row from an optional `clubs[].social` object: `{ facebook, instagram, tiktok, youtube, x }` (each a full URL). The block is hidden until at least one link is present, so clubs without socials show nothing. `validate-data.mjs` guards phones + website URLs before deploy (`node validate-data.mjs`).
 - **Social feeds** (`social.html`) load Elfsight (Instagram) + official TikTok + Facebook Page Plugin, and only render on the live URL, not locally. `.soc-feed-col` is **1400px** wide — the feeds are *not* globally capped to 500px (Facebook's own plugin is hard-capped at 500px, but IG and TikTok are not). Older handover notes claiming a 500px cap are out of date.
 - **FOV photo strip** uses `.fov-gallery` / `.fov-nav` / `.fov-scroll` / `.fov-track` with prev/next arrow buttons — not a plain overflow-scroll strip.
 - The ad **"Advertisement" flag** is a pill positioned against `.ad-banner-wrap` (which is `position:relative`), sitting outside `.ad-banner`.

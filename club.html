@@ -149,6 +149,19 @@
           (c.contacts||[]).map(function(m){ return fact(cIcon(m.role), esc(m.role||"Contact"), esc(m.name)+(m.phone?' &middot; <a href="tel:'+esc(String(m.phone).replace(/\s/g,""))+'">'+esc(m.phone)+'</a>':'')); }).join("") +
           (hasInfo ? "" : fact("ti-mail","Email", ptbc)) +
         '</div>'+
+        (function(){
+          // Per-club social links. Populate by adding a "social" object to the
+          // club in site-data.js, e.g. "social": { "facebook": "https://...",
+          // "instagram": "https://...", "tiktok": "...", "youtube": "...", "x": "..." }.
+          // Hidden entirely until at least one link is present.
+          var S = c.social || {};
+          var defs = [["facebook","ti-brand-facebook","Facebook"],["instagram","ti-brand-instagram","Instagram"],["tiktok","ti-brand-tiktok","TikTok"],["youtube","ti-brand-youtube","YouTube"],["x","ti-brand-x","X"]];
+          var links = defs.filter(function(d){ return S[d[0]]; }).map(function(d){
+            return '<a class="csoc" href="'+esc(S[d[0]])+'" target="_blank" rel="noopener" aria-label="'+esc(c.name)+' on '+d[2]+'"><i class="ti '+d[1]+'"></i></a>';
+          }).join("");
+          return links ? '<div class="block-hed" style="margin-top:24px">Follow '+esc(c.name)+'</div>'+
+                         '<div class="panel" style="display:flex;gap:10px;flex-wrap:wrap">'+links+'</div>' : '';
+        })()+
         (c.pastNames ? '<div class="block-hed" style="margin-top:24px">Club History</div>'+
           '<div class="panel pastnames">'+c.pastNames+'</div>' : '')+
       '</div>'+
