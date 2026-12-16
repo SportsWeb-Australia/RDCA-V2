@@ -1110,10 +1110,13 @@ window.RDCA_DATA = {
       ],
       "real": true,
       "site": "https://whoddlescreekcc",
-      "contact": {
-        "name": "Luke Hetherington",
-        "phone": "0499 995 853 630"
-      },
+      "contacts": [
+        {
+          "role": "President",
+          "name": "Brad Cole",
+          "phone": "0434 216 707"
+        }
+      ],
       "code": "HDC",
       "mapQuery": "Hoddles Creek, Victoria, Australia"
     },
