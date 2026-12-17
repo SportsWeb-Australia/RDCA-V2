@@ -83,6 +83,7 @@ img{display:block;max-width:100%}
 .mob-link{padding:13px 16px;font-size:15px;font-weight:500;color:rgba(255,255,255,.75);border-radius:10px;display:flex;align-items:center;gap:10px;transition:all .15s}
 .mob-link:hover{background:rgba(255,255,255,.08);color:#fff}
 .mob-link i{font-size:18px;width:24px;color:rgba(255,255,255,.4)}
+button.mob-link{background:none;border:0;width:100%;text-align:left;cursor:pointer;font-family:inherit}
 /* TICKER */
 .ticker-bar{background:#060e1a;padding:8px 0;overflow:hidden}
 .ticker-inner{display:flex;align-items:center}
@@ -559,7 +560,7 @@ color:var(--muted);cursor:pointer;display:grid;place-items:center;font-size:13px
     <button onclick="document.getElementById('mob-menu').classList.remove('open')" style="background:rgba(255,255,255,.1);border:none;color:#fff;width:36px;height:36px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center"><i class="ti ti-x" style="font-size:18px"></i></button>
   </div>
   <a href="/" class="mob-link active"><i class="ti ti-home"></i> Home</a>
-  <a href="#" class="mob-link" data-rdca-alerts><i class="ti ti-bell"></i> Match-Day Alerts</a>
+  <button type="button" class="mob-link" data-rdca-alerts><i class="ti ti-bell"></i> Match-Day Alerts</button>
   <div class="mob-group">Competitions</div>
   <a href="/senior-men" class="mob-link"><i class="ti ti-trophy"></i> Seniors</a>
   <a href="/senior-women" class="mob-link"><i class="ti ti-cricket"></i> Women's</a>
@@ -1083,7 +1084,7 @@ color:var(--muted);cursor:pointer;display:grid;place-items:center;font-size:13px
     </div>
     <div style="display:flex;flex-direction:column;gap:10px;min-width:240px">
       <a href="mailto:jmackinnon@cricketvictoria.com.au" style="display:flex;align-items:center;gap:12px;font-size:13px;color:rgba(255,255,255,.75);text-decoration:none"><div style="width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="ti ti-mail" style="font-size:16px;color:var(--red)"></i></div>jmackinnon@cricketvictoria.com.au</a>
-      <a href="#" style="display:flex;align-items:center;gap:12px;font-size:13px;color:rgba(255,255,255,.75);text-decoration:none"><div style="width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="ti ti-map-pin" style="font-size:16px;color:var(--red)"></i></div>Ringwood, Victoria</a>
+      <div style="display:flex;align-items:center;gap:12px;font-size:13px;color:rgba(255,255,255,.75)"><div style="width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="ti ti-map-pin" style="font-size:16px;color:var(--red)"></i></div>Ringwood, Victoria</div>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px">
       <div style="font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.28)">Follow Us</div>

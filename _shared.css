@@ -67,6 +67,7 @@ img{display:block;max-width:100%}
 .mob-link:hover{background:rgba(255,255,255,.08);color:#fff}
 .mob-link i{font-size:18px;width:24px;color:rgba(255,255,255,.4)}
 .mob-link-logo{width:24px;height:22px;object-fit:contain;flex-shrink:0}
+button.mob-link{background:none;border:0;width:100%;text-align:left;cursor:pointer;font-family:inherit}
 /* TICKER */
 .ticker-bar{background:#060e1a;padding:8px 0;overflow:hidden}
 .ticker-inner{display:flex;align-items:center}

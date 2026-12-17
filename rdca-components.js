@@ -47,7 +47,7 @@
     <button onclick="document.getElementById('mob-menu').classList.remove('open')" style="background:rgba(255,255,255,.1);border:none;color:#fff;width:36px;height:36px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center"><i class="ti ti-x" style="font-size:18px"></i></button>
   </div>
   <a href="/" class="mob-link active"><i class="ti ti-home"></i> Home</a>
-  <a href="#" class="mob-link" data-rdca-alerts><i class="ti ti-bell"></i> Match-Day Alerts</a>
+  <button type="button" class="mob-link" data-rdca-alerts><i class="ti ti-bell"></i> Match-Day Alerts</button>
   <div class="mob-group">Competitions</div>
   <a href="/senior-men" class="mob-link"><i class="ti ti-trophy"></i> Seniors</a>
   <a href="/senior-women" class="mob-link"><i class="ti ti-cricket"></i> Women's</a>
