@@ -119,14 +119,20 @@
   var vids = d.videos || [];
   var vh = vids.map(function(v){
     var m = v.mock ? ' <span class="flag flag-mock"><i class="ti ti-flag"></i> sample</span>' : '';
-    return '<a class="vid-card" href="' + esc(v.url || "#") + '">' +
+    var has = v.url && v.url !== "#";
+    // Clickable <a> only when a real video URL exists; otherwise a non-clickable
+    // card so sample/placeholder entries don't present a dead link.
+    var open  = has ? '<a class="vid-card" href="' + esc(v.url) + '" target="_blank" rel="noopener">'
+                    : '<div class="vid-card vid-card--sample">';
+    var close = has ? '</a>' : '</div>';
+    return open +
              '<div class="vid-thumb" style="background-image:url(\'' + esc(v.thumb) + '\')">' +
-               '<span class="vid-play"><i class="ti ti-player-play-filled"></i></span>' +
+               (has ? '<span class="vid-play"><i class="ti ti-player-play-filled"></i></span>' : '') +
                '<span class="vid-comp">' + esc(v.comp) + '</span>' +
              '</div>' +
              '<div class="vid-body"><div class="vid-title">' + esc(v.title) + '</div>' +
                '<div class="vid-meta"><i class="ti ti-calendar"></i> ' + esc(v.date) + m + '</div></div>' +
-           '</a>';
+           close;
   }).join("");
   document.getElementById("vid-mount").innerHTML = vh ||
     '<div class="empty-state"><div class="empty-ic"><i class="ti ti-device-tv"></i></div><h2>No replays yet</h2><p>Recorded broadcasts will appear here through the season.</p></div>';

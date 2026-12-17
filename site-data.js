@@ -2162,8 +2162,7 @@ window.RDCA_DATA = {
         "0",
         "1",
         "2"
-      ],
-      "url": "#"
+      ]
     },
     {
       "id": "prem-r14-lily-nring",
@@ -2202,8 +2201,7 @@ window.RDCA_DATA = {
         "1",
         "W",
         "2"
-      ],
-      "url": "#"
+      ]
     },
     {
       "id": "d1-r14-cold-mtev",
@@ -2242,8 +2240,7 @@ window.RDCA_DATA = {
         "6",
         "0",
         "1"
-      ],
-      "url": "#"
+      ]
     },
     {
       "id": "d1-r14-kil-mont",
@@ -2282,8 +2279,7 @@ window.RDCA_DATA = {
         "1",
         "0",
         "4"
-      ],
-      "url": "#"
+      ]
     },
     {
       "id": "prem-r14-wonga-warr",
@@ -2322,8 +2318,7 @@ window.RDCA_DATA = {
         "2",
         "1",
         "1"
-      ],
-      "url": "#"
+      ]
     },
     {
       "id": "d2-r14-scro-moor",
@@ -2356,8 +2351,7 @@ window.RDCA_DATA = {
       },
       "bestBowler": "D. Cruz 4/37 (14 ov)",
       "lastWicket": "Match complete",
-      "lastSix": [],
-      "url": "#"
+      "lastSix": []
     }
   ],
   "umpires": {
