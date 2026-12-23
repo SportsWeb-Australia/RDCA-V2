@@ -1410,6 +1410,14 @@ window.RDCA_DATA = {
       "suburb": "South Warrandyte",
       "site": "https://www.southwarrandytecc.com",
       "phone": "9879 9342",
+      "seniors": {
+        "name": "Frans Brouwer",
+        "phone": "0408 222 365"
+      },
+      "juniors": {
+        "name": "Matt Fasan",
+        "phone": "0432 732 564"
+      },
       "email": "swt@rdca.com",
       "pastNames": "South Warrandyte (1931 - 2001) <br> South Warrandyte Hawks (2001 - Present)",
       "dbId": "30",
@@ -1572,19 +1580,19 @@ window.RDCA_DATA = {
       "real": true,
       "site": "https://www.warrandytecc.com",
       "phone": "9879 9342",
-      "seniors": {
-        "name": "Frans Brouwer",
-        "phone": "0408 222 365"
-      },
-      "juniors": {
-        "name": "Matt Fasan",
-        "phone": "0432 732 564"
-      },
+      "contacts": [
+        {
+          "role": "Secretary",
+          "name": "Greg Warren",
+          "phone": "0412 368 078"
+        }
+      ],
       "code": "WDT",
       "established": "1855",
       "ground": "Warrandyte Reserve",
       "suburb": "Warrandyte",
-      "email": "wdt@rdca.com",
+      "email": "secretary@warrandytecc.com",
+      "postal": "PO Box 340, Warrandyte VIC 3113",
       "dbId": "34",
       "mapQuery": "Warrandyte Reserve, Victoria, Australia"
     },
