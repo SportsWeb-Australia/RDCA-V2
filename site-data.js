@@ -1579,7 +1579,6 @@ window.RDCA_DATA = {
       ],
       "real": true,
       "site": "https://www.warrandytecc.com",
-      "phone": "9879 9342",
       "contacts": [
         {
           "role": "Secretary",
