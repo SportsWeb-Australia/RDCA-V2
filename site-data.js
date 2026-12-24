@@ -1357,7 +1357,6 @@ window.RDCA_DATA = {
       ],
       "real": true,
       "site": "https://www.facebook.com/SevilleCricketClub1",
-      "phone": "9725 7016",
       "seniors": {
         "name": "Owen Bennett",
         "phone": "0413 150 601"
